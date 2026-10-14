@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
-  <title>Comment gagner gros sur Airbnb en 2026 · ELOK</title>
-  <meta name="description" content="Gagner gros sur Airbnb en 2026 : pricing dynamique, visibilité algorithmique, photos, automatisation et expérience client premium." />
-  <link rel="canonical" href="https://elok.fr/Blog/Comment-gagner-gros-sur-Airbnb-en-2026.html" />
+  <title>Préparez la saison touristique 2026 à Gien · ELOK</title>
+  <meta name="description" content="Saison touristique 2026 à Gien : optimisation annonce, maintenance, événements locaux, expérience voyageurs et conciergerie pour maximiser vos réservations." />
+  <link rel="canonical" href="https://elok.fr/blog/preparez-la-saison-touristique-2026-a-gien.html" />
 
   <link rel="icon" type="image/png" sizes="32x32" href="../Photos/favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="../Photos/favicon-16.png">
@@ -39,8 +39,7 @@
     .wrap{ max-width: var(--max); margin:0 auto; padding: 0 18px; }
 
     /* =========================
-       HEADER = IDENTIQUE BLOG
-       (logo gauche + hamburger)
+       HEADER (identique articles)
        ========================= */
     .topbar{
       position:sticky; top:0; z-index:60;
@@ -52,16 +51,8 @@
       padding-left: max(12px, env(safe-area-inset-left));
       padding-right: max(12px, env(safe-area-inset-right));
     }
-    .nav{
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      gap: 12px;
-    }
-    .brand{
-      display:flex; align-items:center; gap:10px;
-      min-width:0;
-    }
+    .nav{ display:flex; align-items:center; justify-content:space-between; gap: 12px; }
+    .brand{ display:flex; align-items:center; gap:10px; min-width:0; }
     .brand-logo{
       height:28px; width:28px;
       border-radius:50%;
@@ -69,7 +60,6 @@
       display:block;
     }
 
-    /* Bouton menu (hamburger) */
     .hamburger{
       width:44px; height:44px;
       border-radius:14px;
@@ -181,8 +171,6 @@
       color: rgba(17,17,17,.58);
       margin-bottom: 10px;
     }
-
-    /* ✅ Titre = même style que blog */
     h1{
       font-family:"Playfair Display", serif;
       font-weight:700;
@@ -194,10 +182,16 @@
     .lead{
       color: rgba(17,17,17,.72);
       font-size: 18px;
-      max-width: 72ch;
+      max-width: 78ch;
       margin-top: 8px;
     }
+    .meta-line{
+      margin-top: 10px;
+      color: rgba(17,17,17,.62);
+      font-size: 13px;
+    }
 
+    /* ✅ Change la photo ici si tu veux */
     .cover{
       margin: 22px 0 26px;
       border-radius: var(--radius-2);
@@ -206,7 +200,7 @@
       border: 1px solid rgba(17,17,17,.08);
       background:
         linear-gradient(180deg, rgba(17,17,17,.10), rgba(17,17,17,.30)),
-        url("../Photos/Photo23.jpg") center/cover no-repeat;
+        url("../Photos/photo6.jpg") center/cover no-repeat;
       min-height: 240px;
     }
     @media (max-width: 560px){
@@ -235,14 +229,42 @@
       margin: 28px 0 10px;
       color: var(--green);
     }
+    h3{
+      font-family:"Playfair Display", serif;
+      font-weight:700;
+      font-size: 18px;
+      line-height:1.2;
+      margin: 16px 0 6px;
+      color: rgba(17,17,17,.92);
+    }
     p{ margin: 10px 0; color: rgba(17,17,17,.84); }
-    ul{
+    ul, ol{
       margin: 12px 0 14px 20px;
       color: rgba(17,17,17,.84);
       display:grid;
       gap: 8px;
     }
     li{ margin-left: 6px; }
+
+    .note{
+      margin: 14px 0 10px;
+      padding: 14px 14px 14px 16px;
+      border-radius: 16px;
+      background: rgba(31,61,43,.06);
+      border: 1px solid rgba(31,61,43,.16);
+    }
+    .note strong{ color: var(--green); }
+
+    .checklist{
+      margin: 18px 0 0;
+      padding: 16px 16px;
+      border-radius: var(--radius-2);
+      border: 1px solid rgba(17,17,17,.10);
+      background: rgba(255,255,255,.55);
+      box-shadow: var(--shadow-soft);
+    }
+    .checklist h3{ margin-top: 0; color: var(--green); }
+    .checklist ul{ margin-left: 18px; }
 
     .card{
       margin: 28px 0 0;
@@ -257,6 +279,7 @@
       font-size: 20px;
       margin-bottom: 8px;
       line-height:1.15;
+      color: var(--green);
     }
     .card p{ margin: 0 0 12px; color: rgba(17,17,17,.74); }
 
@@ -294,7 +317,6 @@
 </head>
 
 <body>
-  <!-- HEADER identique blog -->
   <header class="topbar">
     <div class="wrap">
       <nav class="nav" aria-label="Navigation principale">
@@ -311,7 +333,6 @@
     </div>
   </header>
 
-  <!-- Drawer -->
   <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
   <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu">
     <div class="drawer-head">
@@ -326,7 +347,6 @@
       </button>
     </div>
 
-    <!-- Liens identiques blog -->
     <a href="../index.html#concept">Concept</a>
     <a href="../index.html#services">Prestations</a>
     <a href="../index.html#methode">Méthode</a>
@@ -345,15 +365,17 @@
       <div class="wrap">
         <a class="back" href="../blog.html"><span>← Retour au blog</span></a>
 
-        <div class="kicker">Rentabilité · 2026</div>
-        <div class="article-date">Publié le 4 mars 2026</div>
-        <h1>Comment gagner gros sur Airbnb en 2026</h1>
+        <div class="kicker">Gien · Saison touristique · 2025</div>
+        <div class="article-date">Publié le 18 mars 2026</div>
+        <h1>Préparez la saison touristique 2025 à Gien : nos conseils pour maximiser vos réservations</h1>
 
         <p class="lead">
-          Le marché Airbnb en 2026 n'a plus rien à voir avec celui d'il y a quelques années. La concurrence est plus forte,
-          les voyageurs plus exigeants, et l'algorithme beaucoup plus sophistiqué. Réussir ne repose plus sur la chance :
-          c'est un business piloté par la data, l'expérience client et la stratégie.
+          La saison touristique 2025 approche à grands pas. Pour un propriétaire en location courte durée à Gien,
+          l’anticipation fait toute la différence : plus de visibilité, plus de réservations, et de meilleurs avis.
+          Voici une méthode simple et concrète pour arriver prêt — et performer.
         </p>
+
+        <div class="meta-line">Article publié le <strong>26 avril 2025</strong></div>
 
         <div class="cover" role="img" aria-label="Illustration de l'article"></div>
         <div class="share-block">
@@ -388,83 +410,135 @@
     <section class="article">
       <div class="wrap">
         <div class="quote">
-          Réussir en 2026 ne dépend plus du logement seul : <strong>le succès vient de la stratégie</strong>.
+          Une saison réussie se joue <strong>avant</strong> la saison : annonce optimisée, logement impeccable, expérience fluide,
+          et communication claire.
         </div>
 
-        <h2>1. Airbnb est devenu un vrai business</h2>
-        <p>La première idée forte est simple : ceux qui gagnent vraiment de l'argent traitent leur location comme une entreprise.</p>
+        <h2>1) Optimisez votre annonce en ligne</h2>
+        <p>
+          Votre annonce est votre vitrine. En 2026, l’enjeu n’est plus “d’être présent” mais d’être <strong>désirable</strong>
+          et <strong>cohérent</strong> : une promesse claire, qui se transforme en réservations.
+        </p>
+
+        <h3>✅ Photos de qualité</h3>
+        <p>
+          Remplacez les photos sombres, en contre-jour ou “grand angle excessif”. Une série efficace contient :
+          photo principale “waouh”, salon, chambre(s), cuisine, salle de bain, entrée, extérieurs, et 2–3 détails premium
+          (machine à café, literie, coin bureau, etc.).
+        </p>
+
+        <h3>✅ Description orientée bénéfices</h3>
+        <p>
+          Mettez en avant ce que le voyageur gagne : tranquillité, accès facile, stationnement, proximité Loire / château,
+          logement adapté aux familles, aux pros, ou aux couples. Structure idéale : <strong>3 bénéfices</strong> en haut,
+          puis une description pièce par pièce, puis les infos pratiques.
+        </p>
+
+        <h3>✅ Tarification adaptée à la demande</h3>
+        <p>
+          Analysez les prix autour de Gien selon les périodes (week-ends, ponts, vacances scolaires, événements).
+          L’objectif : un prix “juste” qui convertit, sans brader. Pensez aussi au <strong>prix total</strong>
+          (frais de ménage / options) qui impacte fortement la décision.
+        </p>
+
+        <h3>✅ Avis clients</h3>
+        <p>
+          Les avis sont un accélérateur de conversion. Après le séjour, envoyez un message simple, chaleureux,
+          et orienté feedback (“si tout était conforme, un avis nous aide énormément”).
+        </p>
+
+        <div class="checklist">
+          <h3>Check-list rapide annonce (30 minutes)</h3>
+          <ul>
+            <li>Photo principale : lumineuse, émotionnelle, lisible sur mobile</li>
+            <li>Titre : cible claire (ex. “Maison calme proche Loire + parking”)</li>
+            <li>Équipements : uniquement ceux réellement présents + visibles en photo</li>
+            <li>Description : bénéfices + repères concrets (à X min de…)</li>
+            <li>Tarifs : cohérents avec la saison et le marché</li>
+          </ul>
+        </div>
+
+        <h2>2) Anticipez l’entretien et la maintenance</h2>
+        <p>
+          Un logement bien entretenu génère de meilleurs avis, plus de réservations et moins de stress.
+          Avant la haute saison, faites une revue “hôtel” : tout doit être fonctionnel, propre, et agréable.
+        </p>
         <ul>
-          <li>Analyser le marché local</li>
-          <li>Suivre les performances</li>
-          <li>Ajuster les prix en continu</li>
-          <li>Optimiser l'expérience client</li>
+          <li>Contrôle équipements : chauffe-eau, plaques, four, frigo, cafetière, Wi-Fi, TV</li>
+          <li>Petites réparations : joints, poignées, portes, luminaires, rideaux, prises</li>
+          <li>Rafraîchissement déco : coussins, plaid, cadres, plantes, luminaires (effet “neuf” immédiat)</li>
+          <li>Propreté irréprochable : vitres, plinthes, poussières, salle de bain, linge</li>
         </ul>
-        <p><strong>👉 Le succès vient de la stratégie, pas du logement seul.</strong></p>
 
-        <h2>2. Le levier n°1 : le pricing dynamique</h2>
-        <p>
-          Les hôtes utilisant des tarifs dynamiques peuvent augmenter leurs revenus de <strong>20 à 40&nbsp;%</strong> par rapport à des prix fixes.
-          Pendant les pics de demande, les tarifs peuvent atteindre <strong>2 à 3×</strong> le prix normal.
-        </p>
-        <p>
-          Le principe : adapter le tarif chaque jour selon la saisonnalité, les événements locaux, les prix concurrents et l'anticipation de réservation.
-          C'est exactement le modèle des hôtels professionnels (<em>yield management</em>).
-        </p>
+        <div class="note">
+          <strong>Astuce ELOK :</strong> un “reset” linge et literie (alèses, oreillers, couette, parure) avant saison
+          augmente les avis “propreté” et “confort” plus que n’importe quelle petite déco. Pour équiper vos lits en linge de qualité hôtelière, pensez à <a href="https://linge-direct.fr/linge-gite-location-saisonniere/">Linge Direct, linge de lit pour gîtes et locations saisonnières</a>.
+        </div>
 
-        <h2>3. L'algorithme Airbnb décide de votre visibilité</h2>
-        <p>En 2026, votre position dans les résultats dépend d'un score de qualité interne. Parmi les critères majeurs :</p>
+        <h2>3) Mettez en avant les événements et activités locales</h2>
+        <p>
+          Les voyageurs ne réservent pas seulement un logement : ils réservent un <strong>programme</strong>.
+          Donnez-leur des raisons de choisir Gien (et votre annonce) plutôt qu’une autre destination.
+        </p>
         <ul>
-          <li>Taux de réponse rapide (&gt; 90&nbsp;%)</li>
-          <li>Zéro annulation hôte</li>
-          <li>Cohérence photos ↔ équipements</li>
-          <li>Notes équilibrées (pas seulement la moyenne globale)</li>
+          <li>Événements : Fête de la Loire, marchés, brocantes, animations saisonnières</li>
+          <li>Incontournables : Château de Gien, balades en bord de Loire, nature et points de vue</li>
+          <li>Expériences : dégustations, producteurs locaux, restaurants, activités famille</li>
         </ul>
-        <p><strong>👉 Ce n'est pas le meilleur logement qui gagne. C'est le logement le mieux optimisé pour l'algorithme.</strong></p>
-
-        <h2>4. Les photos vendent plus que le prix</h2>
         <p>
-          Les annonces performantes ne montrent pas seulement un espace : elles racontent une expérience.
-          Photos lifestyle, photos saisonnières, mise en scène émotionnelle — ces visuels augmentent le taux de réservation
-          car ils permettent au client de se projeter.
+          L’idéal : un guide de séjour clair et “actionnable” (adresses + horaires + trajets + recommandations).
         </p>
 
-        <h2>5. Les meilleurs hôtes automatisent tout</h2>
+        <h2>4) Facilitez l’expérience de vos voyageurs</h2>
         <p>
-          Le temps est l'ennemi de la rentabilité. Les hôtes performants automatisent : messages voyageurs, synchronisation des calendriers,
-          gestion multi-plateformes, planning ménage. L'automatisation réduit les erreurs et améliore l'expérience client,
-          ce qui booste les avis et les réservations.
+          Une expérience fluide = moins de messages = meilleurs avis. Les 3 piliers : entrée simple, informations claires,
+          et petites attentions.
         </p>
 
-        <h2>6. L'expérience client, le vrai facteur différenciant</h2>
+        <h3>✅ Check-in / check-out simplifiés</h3>
         <p>
-          Les voyageurs ne paient plus seulement pour dormir. Ils paient pour une expérience. Les petits détails qui changent tout :
-          panier d'accueil, guide local personnalisé, communication proactive, services additionnels payants.
-          Ces extras augmentent à la fois la satisfaction et les revenus.
+          L’entrée autonome (boîte à clés sécurisée ou serrure connectée) réduit les frictions et augmente la satisfaction,
+          surtout en arrivées tardives.
         </p>
 
-        <h2>7. Les erreurs qui empêchent de gagner gros</h2>
+        <h3>✅ Guide de bienvenue</h3>
+        <p>
+          Donnez les infos essentielles : Wi-Fi, parking, règles, tri, chauffage, équipements, contacts d’urgence,
+          et “comment profiter du logement”.
+        </p>
+
+        <h3>✅ Petites attentions qui marquent</h3>
+        <p>
+          Un panier d’accueil avec 2–3 produits locaux, une bouteille d’eau, un café de qualité, et un mot personnalisé :
+          ce sont de petits coûts pour un grand impact sur les avis.
+        </p>
+
+        <h2>5) Travaillez avec une conciergerie pour une gestion efficace</h2>
+        <p>
+          La haute saison demande une organisation quasi professionnelle : réactivité, ménage, planning, maintenance,
+          tarification, et gestion des imprévus. Déléguer à une conciergerie comme ELOK vous permet de garder la performance
+          sans y passer vos soirées.
+        </p>
         <ul>
-          <li>Prix fixes toute l'année</li>
-          <li>Mauvaise description et photos médiocres</li>
-          <li>Absence de stratégie marketing</li>
-          <li>Mauvaise analyse de marché</li>
+          <li>Gestion des réservations + messages voyageurs</li>
+          <li>Coordination ménage &amp; contrôle qualité</li>
+          <li>Maintenance &amp; interventions rapides</li>
+          <li>Optimisation prix et calendrier selon la demande</li>
         </ul>
-        <p>Beaucoup d'hôtes laissent <strong>20 à 30&nbsp;%</strong> de revenus potentiels simplement en ne suivant pas leurs données.</p>
 
         <h2>Conclusion</h2>
         <p>
-          Gagner gros sur Airbnb en 2026 dépend d'un système optimisé autour de 5 piliers : pricing dynamique, visibilité algorithmique,
-          photos et storytelling, automatisation, expérience client premium. Ceux qui maîtrisent ces leviers passent du statut d'hôte occasionnel
-          à celui d'exploitant rentable.
+          En anticipant dès maintenant, vous mettez toutes les chances de votre côté pour une saison 2026 réussie à Gien :
+          une annonce qui convertit, un logement impeccable, une expérience fluide, et un discours orienté “séjour”.
         </p>
 
         <div class="card">
-          <h3>Vous êtes propriétaire dans le Giennois&nbsp;?</h3>
+          <h3>Vous êtes propriétaire à Gien ou dans le Giennois&nbsp;?</h3>
           <p>
-            ELOK vous accompagne pour optimiser la rentabilité de votre location courte durée, améliorer votre visibilité Airbnb
-            et maximiser vos revenus en toute sérénité.
+            Besoin d’un accompagnement sur-mesure pour maximiser vos réservations et votre rentabilité en 2026 ?
+            Contactez ELOK : on vous aide à optimiser votre annonce, votre expérience voyageurs, et votre pilotage.
           </p>
-          <a class="btn primary" href="../index.html#contact">Confier mon bien →</a>
+          <a class="btn primary" href="../index.html#contact">Contacter ELOK →</a>
         </div>
       </div>
     </section>

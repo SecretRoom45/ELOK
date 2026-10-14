@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
-  <title>Tarification dynamique à Gien : saisons, événements et maximisation des profits · ELOK</title>
-  <meta name="description" content="Comment fixer le bon prix pour votre Airbnb à Gien selon les saisons touristiques et les événements locaux. Guide complet ELOK pour maximiser vos revenus en location courte durée." />
-  <link rel="canonical" href="https://elok.fr/Blog/Tarification-dynamique-Gien-saisons-evenements-locaux.html" />
+  <title>Équipements indispensables pour un Airbnb premium : ce qui fait vraiment la différence · ELOK</title>
+  <meta name="description" content="WiFi rapide, literie haut de gamme, cuisine équipée, extras malins : les équipements qui transforment un logement ordinaire en Airbnb premium et multiplient les avis 5 étoiles." />
+  <link rel="canonical" href="https://elok.fr/blog/equipements-indispensables-airbnb-premium-ce-qui-fait-la-difference.html" />
 
   <link rel="icon" type="image/png" sizes="32x32" href="../Photos/favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="../Photos/favicon-16.png">
@@ -97,6 +97,7 @@
     .back{ display:inline-flex; align-items:center; gap:10px; color:var(--green); font-weight:800; margin-bottom:14px; }
     .back span{ border-bottom:1px solid rgba(31,61,43,.25); padding-bottom:2px; }
     .kicker{ font-size:12px; letter-spacing:2.6px; text-transform:uppercase; color:rgba(17,17,17,.58); margin-bottom:10px; }
+    .article-date{ font-size:13px; color:rgba(17,17,17,.48); margin-bottom:18px; letter-spacing:.2px; }
 
     h1{
       font-family:"Playfair Display",serif; font-weight:700;
@@ -110,7 +111,7 @@
       box-shadow:var(--shadow-strong); border:1px solid rgba(17,17,17,.08);
       background:
         linear-gradient(180deg,rgba(17,17,17,.08),rgba(17,17,17,.30)),
-        url("../Photos/photo6.jpg") center/cover no-repeat;
+        url("../Photos/amenager-un-appartement-pour-la-location-airbnb-768x512.jpg") center/cover no-repeat;
       min-height:240px;
     }
     @media (max-width:560px){
@@ -141,67 +142,68 @@
     ul{ margin:10px 0 14px 20px; color:rgba(17,17,17,.84); display:grid; gap:7px; }
     li{ margin-left:6px; }
 
-    /* Saisons */
-    .seasons{ display:grid; grid-template-columns: repeat(3,1fr); gap:14px; margin:18px 0 24px; }
-    @media (max-width:640px){ .seasons{ grid-template-columns:1fr; } }
+    /* Grille d'équipements */
+    .equip-grid{
+      display:grid; grid-template-columns:repeat(2,1fr); gap:14px; margin:18px 0 24px;
+    }
+    @media (max-width:600px){ .equip-grid{ grid-template-columns:1fr; } }
 
-    .season{
+    .equip-card{
       border-radius:20px; padding:18px 16px;
       border:1px solid rgba(17,17,17,.09);
       background:rgba(255,255,255,.52);
       box-shadow:0 8px 28px rgba(0,0,0,.07);
     }
-    .season-badge{
-      display:inline-flex; align-items:center; gap:7px;
-      font-size:11px; font-weight:800; letter-spacing:2px; text-transform:uppercase;
-      padding:5px 10px; border-radius:999px; margin-bottom:10px;
+    .equip-icon{
+      font-size:24px; margin-bottom:10px; display:block;
     }
-    .season-badge.high{ background:rgba(31,61,43,.12); color:var(--green); }
-    .season-badge.mid{ background:rgba(200,160,60,.14); color:#7a5c00; }
-    .season-badge.low{ background:rgba(17,17,17,.07); color:rgba(17,17,17,.70); }
-    .season h3{ font-size:16px; margin:0 0 8px; }
-    .season p{ font-size:14px; margin:0; color:rgba(17,17,17,.72); }
+    .equip-card h3{ font-size:16px; margin:0 0 6px; }
+    .equip-card p{ font-size:14px; margin:0; color:rgba(17,17,17,.72); }
 
-    /* Stratégies */
-    .strat-block{
+    /* Niveaux */
+    .level-block{
       margin:16px 0 22px; padding:18px 16px;
       border-radius:20px; border:1px solid rgba(17,17,17,.09);
       background:rgba(255,255,255,.52); box-shadow:0 8px 28px rgba(0,0,0,.07);
     }
-    .strat-block h3{ font-size:17px; margin-bottom:10px; }
-    .strat-block ul{ margin:0 0 0 18px; }
-
-    /* Événements */
-    .events{ display:grid; gap:10px; margin:14px 0 22px; }
-    .event{
-      display:flex; align-items:flex-start; gap:12px;
-      padding:14px; border-radius:16px;
-      border:1px solid rgba(17,17,17,.08); background:rgba(255,255,255,.50);
+    .level-badge{
+      display:inline-flex; align-items:center; gap:7px;
+      font-size:11px; font-weight:800; letter-spacing:2px; text-transform:uppercase;
+      padding:5px 10px; border-radius:999px; margin-bottom:10px;
     }
-    .event-icon{
-      flex-shrink:0; width:38px; height:38px; border-radius:12px;
-      background:rgba(31,61,43,.09); display:flex; align-items:center; justify-content:center;
-      font-size:18px;
-    }
-    .event-body h3{ font-size:16px; margin:0 0 4px; }
-    .event-body p{ font-size:14px; margin:0; color:rgba(17,17,17,.72); }
-
-    /* Outils */
-    .tools{ display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:14px 0 22px; }
-    @media (max-width:640px){ .tools{ grid-template-columns:1fr; } }
-    .tool{
-      padding:14px; border-radius:16px;
-      border:1px solid rgba(17,17,17,.09); background:rgba(255,255,255,.55);
-      box-shadow:0 6px 20px rgba(0,0,0,.06);
-    }
-    .tool strong{ display:block; margin-bottom:6px; font-size:16px; color:var(--green); }
-    .tool p{ font-size:14px; margin:0; color:rgba(17,17,17,.72); }
+    .level-badge.base{ background:rgba(17,17,17,.07); color:rgba(17,17,17,.70); }
+    .level-badge.mid{ background:rgba(200,160,60,.14); color:#7a5c00; }
+    .level-badge.premium{ background:rgba(31,61,43,.12); color:var(--green); }
+    .level-block h3{ font-size:17px; margin-bottom:10px; }
+    .level-block ul{ margin:0 0 0 18px; }
 
     .tip{
       margin:20px 0 14px; padding:14px 16px; border-radius:16px;
       background:rgba(31,61,43,.06); border:1px solid rgba(31,61,43,.16); color:rgba(17,17,17,.80);
     }
     .tip strong{ color:var(--green); }
+
+    .note{
+      margin:16px 0; padding:14px 16px; border-radius:16px;
+      background:rgba(255,255,255,.55); border:1px solid rgba(17,17,17,.09);
+      color:rgba(17,17,17,.80); font-size:15px;
+    }
+    .note strong{ color:var(--ink); }
+
+    /* Extras malins */
+    .extras{ display:grid; gap:10px; margin:14px 0 22px; }
+    .extra{
+      display:flex; align-items:flex-start; gap:12px;
+      padding:14px; border-radius:16px;
+      border:1px solid rgba(17,17,17,.08); background:rgba(255,255,255,.50);
+    }
+    .extra-icon{
+      flex-shrink:0; width:38px; height:38px; border-radius:12px;
+      background:rgba(31,61,43,.09); display:flex; align-items:center; justify-content:center;
+      font-size:18px;
+    }
+    .extra-body h3{ font-size:16px; margin:0 0 4px; }
+    .extra-body p{ font-size:14px; margin:0; color:rgba(17,17,17,.72); }
 
     .card{
       margin:30px 0 0; padding:20px 18px; border-radius:var(--radius-2);
@@ -211,8 +213,6 @@
     .card p{ margin:0 0 14px; color:rgba(17,17,17,.74); }
 
     footer{ padding:42px 0; border-top:1px solid rgba(17,17,17,.08); color:rgba(17,17,17,.72); font-size:13px; }
-
-    .article-date{ font-size:13px; color:rgba(17,17,17,.48); margin-bottom:18px; letter-spacing:.2px; }
     .share-block{ margin:36px 0 0; padding:22px 0 0; border-top:1px solid rgba(17,17,17,.09); }
     .share-label{ font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:2px; color:rgba(17,17,17,.50); margin-bottom:12px; }
     .share-links{ display:flex; flex-wrap:wrap; gap:8px; }
@@ -283,15 +283,16 @@
     <section class="hero">
       <div class="wrap">
         <a class="back" href="../blog.html"><span>← Retour au blog</span></a>
-        <div class="kicker">Tarification · Gien · Location courte durée</div>
-        <div class="article-date">Publié le 26 novembre 2025</div>
-        <h1>Tarification dynamique à Gien : comment maximiser vos revenus selon les saisons et les événements</h1>
+        <div class="kicker">Équipements · Airbnb Premium · Expérience voyageur</div>
+        <div class="article-date">Publié le 27 avril 2026</div>
+        <h1>Équipements indispensables pour un Airbnb premium : ce qui fait vraiment la différence</h1>
         <p class="lead">
-          Fixer le bon prix pour votre Airbnb à Gien n'est pas une science exacte — c'est une stratégie.
-          Saisons touristiques, événements locaux, outils automatisés : voici comment ajuster vos tarifs
-          tout au long de l'année pour ne jamais laisser de revenus sur la table.
+          Entre un logement qui génère des avis 3 étoiles et un qui enchaîne les 5 étoiles,
+          la différence ne tient pas toujours au bien lui-même — elle tient à ce qu'on y met.
+          WiFi ultra-rapide, literie digne d'un hôtel, cuisine bien pensée : voici les équipements
+          qui transforment un séjour ordinaire en expérience mémorable.
         </p>
-        <div class="cover" role="img" aria-label="Vue de Gien et de la Loire"></div>
+        <div class="cover" role="img" aria-label="Intérieur d'un logement Airbnb premium"></div>
         <div class="share-block">
           <p class="share-label">Partager cet article</p>
           <div class="share-links">
@@ -325,150 +326,198 @@
       <div class="wrap">
 
         <div class="quote">
-          Un prix trop bas remplit votre calendrier mais vide votre compte.
-          Un prix trop haut vide votre calendrier. La tarification dynamique, c'est trouver
-          le point optimal — chaque nuit, chaque semaine.
+          Les voyageurs ne retiennent pas ce qui était bien — ils retiennent ce qui les a surpris
+          en bien. Ce sont ces petits détails qui transforment un client satisfait en ambassadeur
+          de votre logement.
         </div>
 
-        <h2>Comprendre la saisonnalité à Gien</h2>
+        <h2>Pourquoi les équipements font la différence sur Airbnb</h2>
         <p>
-          Gien, avec son château médiéval, ses paysages le long de la Loire et son agenda culturel,
-          attire des visiteurs à profil très différent selon les périodes. Comprendre ces cycles est
-          la première condition d'une tarification efficace.
+          Sur Airbnb, l'algorithme récompense les logements qui obtiennent des avis élevés de manière
+          constante. Or, la qualité des équipements est systématiquement citée dans les avis : une
+          connexion WiFi lente, une literie inconfortable ou une cuisine mal équipée suffisent à faire
+          tomber la note globale — même si tout le reste était parfait.
+        </p>
+        <p>
+          Investir dans les bons équipements n'est pas une dépense : c'est un levier de rentabilité.
+          Un logement mieux noté se classe plus haut, se réserve plus vite et justifie un tarif plus élevé.
         </p>
 
-        <div class="seasons">
-          <div class="season">
-            <div class="season-badge high">Haute saison</div>
-            <h3>Mai → Septembre</h3>
-            <p>Forte demande liée aux vacances d'été, au tourisme de Loire et aux événements culturels. C'est votre fenêtre pour maximiser les tarifs.</p>
-          </div>
-          <div class="season">
-            <div class="season-badge mid">Moyenne saison</div>
-            <h3>Avril & Octobre</h3>
-            <p>Températures douces, demande soutenue mais moins intense. Stratégie de transition : maintenir le taux d'occupation sans brader les prix.</p>
-          </div>
-          <div class="season">
-            <div class="season-badge low">Basse saison</div>
-            <h3>Novembre → Mars</h3>
-            <p>Fréquentation touristique en retrait, mais opportunités avec les déplacements professionnels et les événements hivernaux.</p>
-          </div>
-        </div>
-
-        <h2>Stratégies par saison</h2>
-
-        <div class="strat-block">
-          <h3>Haute saison — tarifs élevés, flexibilité réduite</h3>
-          <p>C'est la période où la demande dépasse l'offre. Ne la sous-exploitez pas.</p>
-          <ul>
-            <li>Augmentez vos tarifs de <strong>20 à 30 %</strong> par rapport à la basse saison — davantage les week-ends et jours fériés</li>
-            <li>Imposez un <strong>minimum de 3 à 4 nuits</strong> pour limiter les changements fréquents et sécuriser des revenus stables</li>
-            <li>Identifiez les pics événementiels (Journées du Patrimoine, festivals d'été) et appliquez une <strong>surcharge ponctuelle</strong> de 15 à 25 %</li>
-          </ul>
-        </div>
-
-        <div class="strat-block">
-          <h3>Moyenne saison — offres ciblées pour maintenir l'occupation</h3>
-          <p>La demande est là, mais les voyageurs comparent davantage. Restez attractif sans casser vos prix.</p>
-          <ul>
-            <li>Proposez des <strong>réductions de 10 à 15 %</strong> pour les séjours d'une semaine ou plus</li>
-            <li>Ajoutez de la valeur perçue : late check-out offert, guide local personnalisé, petit bonus d'accueil</li>
-            <li>Surveillez les prix des logements concurrents à Gien pour rester dans la bonne fourchette</li>
-          </ul>
-        </div>
-
-        <div class="strat-block">
-          <h3>Basse saison — tarifs compétitifs et offres longue durée</h3>
-          <p>Captez les professionnels en mission, les télétravailleurs et les retraités qui voyagent hors saison.</p>
-          <ul>
-            <li>Réduisez vos prix de <strong>20 à 30 %</strong> par rapport à la haute saison pour déclencher les réservations</li>
-            <li>Proposez des offres longue durée : <strong>7 nuits au prix de 5</strong>, ou un mois au prix de trois semaines</li>
-            <li>Activez les <strong>offres de dernière minute</strong> (−10 à 20 %) pour combler les trous en semaine</li>
-          </ul>
-        </div>
-
-        <h2>Tirer parti des événements locaux</h2>
+        <h2>Les fondamentaux non-négociables</h2>
         <p>
-          Chaque événement à Gien crée un pic de demande localisé. Les propriétaires qui anticipent
-          ces dates et ajustent leurs tarifs à l'avance sont ceux qui enregistrent les meilleures nuits de l'année.
+          Avant même de penser aux extras, certains équipements sont attendus par défaut par les voyageurs.
+          Leur absence entraîne quasi-systématiquement une mention négative dans les avis.
         </p>
 
-        <div class="events">
-          <div class="event">
-            <div class="event-icon">🏛️</div>
-            <div class="event-body">
-              <h3>Journées du Patrimoine — Septembre</h3>
-              <p>Affluence de visiteurs venus découvrir le château et les sites historiques. Opportunité d'augmenter les tarifs et d'imposer un minimum de 2 nuits.</p>
-            </div>
+        <div class="equip-grid">
+          <div class="equip-card">
+            <span class="equip-icon">📶</span>
+            <h3>WiFi haut débit fiable</h3>
+            <p>Le critère numéro un pour les voyageurs d'affaires et les télétravailleurs. Visez au minimum 100 Mb/s et affichez le débit réel dans votre annonce — pas seulement "WiFi disponible".</p>
           </div>
-          <div class="event">
-            <div class="event-icon">🎨</div>
-            <div class="event-body">
-              <h3>Festival de la Faïence</h3>
-              <p>Amateurs d'art et collectionneurs se déplacent pour les collections exclusives de la faïencerie de Gien. Clientèle à fort pouvoir d'achat, sensible à la qualité du logement.</p>
-            </div>
+          <div class="equip-card">
+            <span class="equip-icon">🛏️</span>
+            <h3>Literie de qualité hôtelière</h3>
+            <p>Matelas ferme ou mi-ferme de bonne marque, protège-matelas imperméable, oreillers en quantité suffisante, draps 100 % coton 200 fils minimum. C'est l'investissement le plus rentable.</p>
           </div>
-          <div class="event">
-            <div class="event-icon">⛵</div>
-            <div class="event-body">
-              <h3>Régates de Loire</h3>
-              <p>Compétitions nautiques qui attirent un public sportif et familial. Réservations courtes mais à forte valeur sur les week-ends de course.</p>
-            </div>
+          <div class="equip-card">
+            <span class="equip-icon">🍳</span>
+            <h3>Cuisine vraiment équipée</h3>
+            <p>Cafetière à capsules ET cafetière filtre, poêles de qualité, couteaux bien aiguisés, planche à découper, sel/poivre/huile d'olive. Les voyageurs qui cuisinent le remarquent toujours.</p>
           </div>
-          <div class="event">
-            <div class="event-icon">🎄</div>
-            <div class="event-body">
-              <h3>Marchés de Noël et événements hivernaux</h3>
-              <p>Familles et groupes en quête d'un séjour cosy. Une décoration soignée et une atmosphère chaleureuse justifient un tarif premium même en basse saison.</p>
-            </div>
+          <div class="equip-card">
+            <span class="equip-icon">🚿</span>
+            <h3>Salle de bain soignée</h3>
+            <p>Serviettes épaisses (au moins deux jeux par personne), sèche-cheveux puissant, gel douche et shampoing de qualité, miroir bien éclairé. L'hôtel commence ici.</p>
           </div>
+        </div>
+
+        <h2>Les trois niveaux d'équipement</h2>
+
+        <div class="level-block">
+          <div class="level-badge base">Niveau de base</div>
+          <h3>Ce que tout le monde propose</h3>
+          <p>Suffisant pour éviter les mauvaises notes, insuffisant pour se démarquer.</p>
+          <ul>
+            <li>WiFi (sans précision de débit)</li>
+            <li>Lit avec matelas standard</li>
+            <li>Micro-ondes, plaques de cuisson, réfrigérateur</li>
+            <li>Serviettes et draps fournis</li>
+            <li>Télévision avec accès TNT</li>
+          </ul>
+        </div>
+
+        <div class="level-block">
+          <div class="level-badge mid">Niveau intermédiaire</div>
+          <h3>Ce qui génère de bons avis</h3>
+          <p>La majorité des hôtes sérieux visent ce niveau — il justifie un prix 15 à 25 % supérieur à la moyenne.</p>
+          <ul>
+            <li>WiFi fibre &gt; 100 Mb/s affiché dans l'annonce</li>
+            <li>Matelas de marque reconnue (Emma, Simba, Dunlopillo…)</li>
+            <li>Cafetière Nespresso ou Dolce Gusto avec capsules offertes</li>
+            <li>Smart TV avec Netflix ou accès streaming</li>
+            <li>Lave-linge (idéalement combiné lave-linge/sèche-linge)</li>
+            <li>Produits d'accueil soignés (savon, gel douche, shampoing de marque)</li>
+          </ul>
+        </div>
+
+        <div class="level-block">
+          <div class="level-badge premium">Niveau premium</div>
+          <h3>Ce qui crée des fans et remplit le calendrier</h3>
+          <p>Les hôtes Superhost avec des notes constantes à 4,9+ investissent dans ces éléments.</p>
+          <ul>
+            <li>Literie hôtelière complète : surmatelas, traversin, couette 4 saisons</li>
+            <li>Espace de travail dédié avec chaise ergonomique et écran externe</li>
+            <li>Machine à café grain ou cafetière de barista</li>
+            <li>Panier d'accueil (jus, biscuits locaux, thé, confiture artisanale)</li>
+            <li>Guide local personnalisé (restaurants, visites, bons plans à Gien)</li>
+            <li>Chargeurs universels, adaptateurs, rallonge multiprises</li>
+            <li>Bouilloire, grille-pain, presse-agrumes</li>
+          </ul>
         </div>
 
         <div class="tip">
-          <strong>Conseil ELOK :</strong> bloquez les dates des événements locaux dans votre calendrier dès le début de l'année.
-          Ajustez les tarifs 6 à 8 semaines à l'avance — c'est quand les réservations d'événements se font le plus.
-          Trop tard, et vos concurrents auront déjà capté la demande.
+          <strong>Conseil ELOK :</strong> photographiez systématiquement vos équipements premium et intégrez-les
+          à vos photos d'annonce. Un voyageur qui voit la machine à café grain, le plan de travail bien organisé
+          ou le panier d'accueil avant de réserver aura des attentes calibrées — et les satisfaire générera
+          un avis 5 étoiles.
         </div>
 
-        <h2>Les outils de tarification dynamique</h2>
+        <h2>Les extras malins qui font toute la différence</h2>
         <p>
-          Gérer manuellement ses prix sur 365 jours est chronophage et imprécis. Les outils spécialisés
-          analysent en temps réel l'offre, la demande, la saisonnalité et les événements locaux
-          pour ajuster vos tarifs automatiquement.
+          Au-delà des fondamentaux, certains équipements peu coûteux créent une impression durable.
+          Ce sont eux que les voyageurs mentionnent spontanément dans leurs avis.
         </p>
 
-        <div class="tools">
-          <div class="tool">
-            <strong>PriceLabs</strong>
-            <p>Ajustement automatique basé sur les événements locaux, la demande et la saisonnalité. Très répandu chez les hôtes professionnels.</p>
+        <div class="extras">
+          <div class="extra">
+            <div class="extra-icon">🔌</div>
+            <div class="extra-body">
+              <h3>Multiprises et chargeurs à portée du lit</h3>
+              <p>Une multiprise avec ports USB de chaque côté du lit. Coût : moins de 20 €. Impact sur les avis : disproportionné. Les voyageurs qui trouvent une prise morte à 11 % de batterie s'en souviennent.</p>
+            </div>
           </div>
-          <div class="tool">
-            <strong>Beyond Pricing</strong>
-            <p>Synchronisation des prix sur toutes vos plateformes de réservation. Idéal si vous gérez plusieurs annonces.</p>
+          <div class="extra">
+            <div class="extra-icon">🧴</div>
+            <div class="extra-body">
+              <h3>Kit de confort de salle de bain</h3>
+              <p>Cotons-tiges, démaquillants, rasoir de secours, kit couture, miroir grossissant. Ce sont les petits oublis du voyageur pressé — les fournir à l'avance, c'est anticiper un besoin et marquer les esprits.</p>
+            </div>
           </div>
-          <div class="tool">
-            <strong>Wheelhouse</strong>
-            <p>Plus flexible, il laisse la main au propriétaire tout en automatisant l'essentiel. Bonne option pour débuter.</p>
+          <div class="extra">
+            <div class="extra-icon">🌡️</div>
+            <div class="extra-body">
+              <h3>Thermostat connecté ou ventilateur silencieux</h3>
+              <p>Le confort thermique est l'une des premières causes de mauvais avis en été comme en hiver. Un ventilateur silencieux ou un thermostat programmable règle 90 % des plaintes liées à la température.</p>
+            </div>
+          </div>
+          <div class="extra">
+            <div class="extra-icon">📖</div>
+            <div class="extra-body">
+              <h3>Guide local manuscrit ou illustré</h3>
+              <p>Un carnet avec vos adresses préférées à Gien (restaurants, marché, balade au bord de la Loire, château) vaut mieux que dix guides touristiques génériques. C'est personnel, local et très bien noté.</p>
+            </div>
+          </div>
+          <div class="extra">
+            <div class="extra-icon">🧺</div>
+            <div class="extra-body">
+              <h3>Kit premiers secours et pharmacie de base</h3>
+              <p>Paracétamol, pansements, sérum physiologique, antiseptique. Mentionnez-le dans votre livret d'accueil. Un voyageur qui tombe malade et trouve ces produits à disposition vous laissera un avis reconnaissant.</p>
+            </div>
+          </div>
+          <div class="extra">
+            <div class="extra-icon">☂️</div>
+            <div class="extra-body">
+              <h3>Parapluies et équipements de confort saisonnier</h3>
+              <p>Des parapluies prêts à l'entrée en hiver, un ventilateur en été, un dégivrant pour voitures en cas de gel : des attentions simples qui témoignent d'une vraie réflexion sur l'expérience voyageur.</p>
+            </div>
           </div>
         </div>
 
-        <h2>Analyser et ajuster régulièrement</h2>
+        <h2>Ce qu'il faut éviter absolument</h2>
         <p>
-          La tarification n'est pas un réglage qu'on fait une fois pour toutes. Le marché évolue,
-          les événements changent, la concurrence s'adapte. Pour rester performant :
+          Certains équipements mal choisis ou en mauvais état font plus de mal que leur absence :
         </p>
         <ul>
-          <li>Analysez votre <strong>taux d'occupation mensuel</strong> — un taux trop élevé (>90 %) signale souvent des prix trop bas</li>
-          <li>Consultez régulièrement les annonces similaires à Gien pour vous situer dans la fourchette</li>
-          <li>Testez des variations de prix sur les périodes creuses pour identifier le seuil déclencheur de réservations</li>
+          <li><strong>WiFi lent ou instable</strong> — mieux vaut ne pas le proposer que d'afficher un débit de 5 Mb/s</li>
+          <li><strong>Matelas usé ou creux</strong> — c'est la première chose citée dans les avis négatifs liés au confort</li>
+          <li><strong>Serviettes fines ou décolorées</strong> — une serviette de mauvaise qualité se remarque immédiatement</li>
+          <li><strong>Appareils défectueux non signalés</strong> — un micro-ondes qui ne chauffe pas ou une hotte bruyante génèrent une frustration disproportionnée</li>
+          <li><strong>Cuisine mal rangée ou incomplète</strong> — chercher un ouvre-boîte pendant dix minutes est un souvenir négatif garanti</li>
         </ul>
 
+        <div class="note">
+          <strong>À retenir :</strong> chaque équipement présent dans votre logement est une promesse faite au voyageur.
+          Une promesse tenue génère de la satisfaction. Une promesse déçue génère un avis négatif.
+          Mieux vaut en proposer moins mais en parfait état que beaucoup avec des lacunes.
+        </div>
+
+        <h2>Quel budget prévoir ?</h2>
+        <p>
+          Mettre à niveau un logement de niveau de base vers le niveau premium ne nécessite pas de
+          travaux ni d'investissement massif. Voici une estimation réaliste pour un appartement de type T2 :
+        </p>
+        <ul>
+          <li><strong>Literie complète</strong> (matelas + surmatelas + draps + oreillers) : 300 à 600 €</li>
+          <li><strong>Machine à café + cafetière filtre</strong> : 80 à 150 €</li>
+          <li><strong>Smart TV 43"</strong> avec abonnement streaming : 250 à 350 €</li>
+          <li><strong>Équipement cuisine</strong> (poêles, couteaux, accessoires) : 80 à 150 €</li>
+          <li><strong>Salle de bain</strong> (serviettes épaisses + produits de qualité) : 60 à 120 €</li>
+          <li><strong>Extras malins</strong> (multiprises, kit accueil, guide local) : 40 à 80 €</li>
+        </ul>
+        <p>
+          Soit un investissement total de <strong>800 à 1 450 €</strong> pour passer d'un logement ordinaire
+          à un Airbnb premium — généralement amorti en deux à trois mois grâce à l'augmentation du taux
+          d'occupation et du tarif nuitée.
+        </p>
+
         <div class="card">
-          <h3>Vous voulez déléguer la tarification à des experts ?</h3>
+          <h3>Vous voulez un audit de votre logement ?</h3>
           <p>
-            ELOK gère l'intégralité de la stratégie tarifaire de vos biens à Gien : analyse du marché local,
-            configuration des outils de pricing dynamique, ajustements événementiels et suivi mensuel des performances.
-            <strong>Vous encaissez, on optimise.</strong>
+            ELOK accompagne les propriétaires à Gien pour optimiser l'équipement, la présentation et
+            la gestion de leur bien. Nous identifions les points de friction, suggérons les investissements
+            les plus rentables et mettons en place les process qui génèrent des avis 5 étoiles en continu.
+            <strong>Un seul objectif : maximiser vos revenus.</strong>
           </p>
           <a class="btn primary" href="../index.html#contact">Confier mon bien à ELOK →</a>
         </div>
@@ -482,9 +531,6 @@
           <div id="disqus_thread"></div>
           <noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
         </div>
-
-      </div>
-    </section>
 
     <footer>
       <div class="wrap">

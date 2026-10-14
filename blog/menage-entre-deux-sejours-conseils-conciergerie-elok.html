@@ -1,12 +1,11 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
-  <title>Algorithme Airbnb 2026 : ce qui a changé · ELOK</title>
-  <meta name="description" content="Algorithme Airbnb 2026 : ce qui a vraiment changé et les leviers concrets pour dominer les classements (conversion, cohérence, réactivité, photos, badge, annulation, prix)." />
-  <link rel="canonical" href="https://elok.fr/Blog/Algorithme-Airbnb-2026-ce-qui-a-change.html" />
+  <title>Comment faire un bon ménage entre deux séjours · ELOK</title>
+  <meta name="description" content="Conseils et astuces de la conciergerie ELOK pour réaliser un ménage impeccable entre deux réservations : kit, zones stratégiques, finitions et dernière vérification." />
+  <link rel="canonical" href="https://elok.fr/blog/menage-entre-deux-sejours-conseils-conciergerie-elok.html" />
 
   <link rel="icon" type="image/png" sizes="32x32" href="../Photos/favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="../Photos/favicon-16.png">
@@ -39,9 +38,6 @@
     a{ color: inherit; text-decoration:none; }
     .wrap{ max-width: var(--max); margin:0 auto; padding: 0 18px; }
 
-    /* =========================
-       HEADER = IDENTIQUE BLOG
-       ========================= */
     .topbar{
       position:sticky; top:0; z-index:60;
       padding: 14px 0;
@@ -49,34 +45,17 @@
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       border-bottom: 1px solid rgba(17,17,17,.08);
-      padding-left: max(12px, env(safe-area-inset-left));
-      padding-right: max(12px, env(safe-area-inset-right));
     }
-    .nav{
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      gap: 12px;
-    }
-    .brand{
-      display:flex; align-items:center; gap:10px;
-      min-width:0;
-    }
-    .brand-logo{
-      height:28px; width:28px;
-      border-radius:50%;
-      object-fit:cover;
-      display:block;
-    }
+    .nav{ display:flex; align-items:center; justify-content:space-between; gap:12px; }
+    .brand{ display:flex; align-items:center; gap:10px; min-width:0; }
+    .brand-logo{ height:28px; width:28px; border-radius:50%; object-fit:cover; display:block; }
 
     .hamburger{
       width:44px; height:44px;
       border-radius:14px;
       border:1px solid rgba(31,61,43,.18);
       background: rgba(255,255,255,.60);
-      display:inline-flex;
-      align-items:center;
-      justify-content:center;
+      display:inline-flex; align-items:center; justify-content:center;
       box-shadow: 0 10px 30px rgba(0,0,0,.06);
     }
     .hamburger svg{ width:20px; height:20px; }
@@ -89,8 +68,7 @@
       z-index:70;
     }
     .drawer{
-      position:fixed;
-      top:0; right:0; height:100%;
+      position:fixed; top:0; right:0; height:100%;
       width:min(380px, 88vw);
       background: rgba(246,244,239,.98);
       border-left:1px solid rgba(17,17,17,.10);
@@ -99,86 +77,38 @@
       transition: transform .22s ease;
       z-index:71;
       padding: 16px;
-      display:flex;
-      flex-direction:column;
-      gap: 10px;
+      display:flex; flex-direction:column; gap: 10px;
     }
     .drawer-head{
       display:flex; align-items:center; justify-content:space-between; gap:12px;
       padding-bottom: 10px;
       border-bottom: 1px solid rgba(17,17,17,.08);
     }
-    .drawer-title{
-      font-family:"Playfair Display", serif;
-      font-weight:700;
-      font-size: 18px;
-    }
+    .drawer-title{ font-family:"Playfair Display", serif; font-weight:700; font-size:18px; }
     .drawer-close{
-      width:44px; height:44px;
-      border-radius:14px;
-      border:1px solid rgba(31,61,43,.18);
-      background: rgba(255,255,255,.65);
+      width:44px; height:44px; border-radius:14px;
+      border:1px solid rgba(31,61,43,.18); background: rgba(255,255,255,.65);
       display:inline-flex; align-items:center; justify-content:center;
     }
-    .drawer a{
-      display:flex;
-      padding: 12px 12px;
-      border-radius: 14px;
-      font-weight:700;
-      color: rgba(17,17,17,.92);
-    }
-    .drawer a:hover{ background: rgba(31,61,43,.08); color: var(--green); }
-    .drawer a.active{ background: rgba(31,61,43,.10); color: var(--green); }
-
-    .drawer-actions{
-      margin-top:auto;
-      display:grid;
-      gap:10px;
-      padding-top: 10px;
-      border-top: 1px solid rgba(17,17,17,.08);
-    }
+    .drawer a{ display:flex; padding:12px; border-radius:14px; font-weight:700; color:rgba(17,17,17,.92); }
+    .drawer a:hover{ background:rgba(31,61,43,.08); color:var(--green); }
+    .drawer a.active{ background:rgba(31,61,43,.10); color:var(--green); }
+    .drawer-actions{ margin-top:auto; display:grid; gap:10px; padding-top:10px; border-top:1px solid rgba(17,17,17,.08); }
     .btn{
       display:inline-flex; align-items:center; justify-content:center;
-      padding: 12px 18px;
-      border-radius:999px;
-      border: 1px solid rgba(31,61,43,.18);
-      font-weight:700;
-      font-size:14px;
-      white-space:nowrap;
-      background: transparent;
+      padding:12px 18px; border-radius:999px;
+      border:1px solid rgba(31,61,43,.18);
+      font-weight:700; font-size:14px; white-space:nowrap; background:transparent;
     }
-    .btn.primary{
-      background: var(--green);
-      color:#fff;
-      border-color: rgba(31,61,43,.55);
-    }
-
+    .btn.primary{ background:var(--green); color:#fff; border-color:rgba(31,61,43,.55); }
     .drawer-open .drawer-backdrop{ opacity:1; pointer-events:auto; }
-    .drawer-open .drawer{ transform: translateX(0); }
+    .drawer-open .drawer{ transform:translateX(0); }
 
-    /* =========================
-       ARTICLE
-       ========================= */
+    /* ARTICLE */
     .hero{ padding: 34px 0 10px; }
-    .back{
-      display:inline-flex;
-      align-items:center;
-      gap:10px;
-      color: var(--green);
-      font-weight:800;
-      margin-bottom: 14px;
-    }
-    .back span{
-      border-bottom: 1px solid rgba(31,61,43,.25);
-      padding-bottom:2px;
-    }
-    .kicker{
-      font-size:12px;
-      letter-spacing:2.6px;
-      text-transform:uppercase;
-      color: rgba(17,17,17,.58);
-      margin-bottom: 10px;
-    }
+    .back{ display:inline-flex; align-items:center; gap:10px; color:var(--green); font-weight:800; margin-bottom:14px; }
+    .back span{ border-bottom:1px solid rgba(31,61,43,.25); padding-bottom:2px; }
+    .kicker{ font-size:12px; letter-spacing:2.6px; text-transform:uppercase; color:rgba(17,17,17,.58); margin-bottom:10px; }
 
     h1{
       font-family:"Playfair Display", serif;
@@ -188,118 +118,102 @@
       margin-bottom:12px;
       letter-spacing:-0.4px;
     }
-    .lead{
-      color: rgba(17,17,17,.72);
-      font-size: 18px;
-      max-width: 74ch;
-      margin-top: 8px;
-    }
+    .lead{ color:rgba(17,17,17,.72); font-size:18px; max-width:74ch; margin-top:8px; }
 
-    /* Change la photo ici si besoin */
     .cover{
       margin: 22px 0 26px;
       border-radius: var(--radius-2);
       overflow:hidden;
       box-shadow: var(--shadow-strong);
-      border: 1px solid rgba(17,17,17,.08);
+      border:1px solid rgba(17,17,17,.08);
       background:
-        linear-gradient(180deg, rgba(17,17,17,.10), rgba(17,17,17,.30)),
-        url("../Photos/ALGO.png") center/cover no-repeat;
+        linear-gradient(180deg, rgba(17,17,17,.08), rgba(17,17,17,.28)),
+        url("../Photos/PHOTO2.jpeg") center/cover no-repeat;
       min-height: 240px;
     }
-    @media (max-width: 560px){
-      .wrap{ padding: 0 16px; }
-      .cover{ min-height: 210px; border-radius: 22px; }
-      .lead{ font-size: 17px; }
+    @media (max-width:560px){
+      .wrap{ padding:0 16px; }
+      .cover{ min-height:200px; border-radius:22px; }
+      .lead{ font-size:17px; }
     }
 
-    .article{ padding: 8px 0 84px; }
+    .article{ padding:8px 0 84px; }
 
     .quote{
-      border-left: 4px solid var(--green);
-      padding: 12px 14px 12px 16px;
-      margin: 18px 0 22px;
-      color: rgba(17,17,17,.74);
-      font-size: 18px;
-      background: rgba(255,255,255,.35);
-      border-radius: 12px;
+      border-left:4px solid var(--green);
+      padding:12px 14px 12px 16px;
+      margin:18px 0 22px;
+      color:rgba(17,17,17,.74);
+      font-size:18px;
+      background:rgba(255,255,255,.35);
+      border-radius:12px;
     }
 
     h2{
       font-family:"Playfair Display", serif;
       font-weight:700;
-      font-size: clamp(24px, 2.4vw, 32px);
+      font-size: clamp(22px, 2.4vw, 30px);
       line-height:1.15;
-      margin: 28px 0 10px;
-      color: var(--green);
+      margin:30px 0 10px;
+      color:var(--green);
     }
-    h3{
+    p{ margin:10px 0; color:rgba(17,17,17,.84); }
+    ul, ol{ margin:12px 0 14px 20px; color:rgba(17,17,17,.84); display:grid; gap:8px; }
+    li{ margin-left:6px; }
+
+    /* Étapes numérotées */
+    .steps{ margin:18px 0 24px; display:grid; gap:14px; }
+    .step{
+      display:flex; gap:14px; align-items:flex-start;
+      padding:16px;
+      border-radius:18px;
+      border:1px solid rgba(17,17,17,.09);
+      background:rgba(255,255,255,.52);
+      box-shadow:0 8px 28px rgba(0,0,0,.07);
+    }
+    .step-num{
+      flex-shrink:0;
+      width:34px; height:34px;
+      border-radius:50%;
+      background:var(--green);
+      color:#fff;
+      display:flex; align-items:center; justify-content:center;
+      font-weight:800; font-size:15px;
+      margin-top:2px;
+    }
+    .step-body h3{
       font-family:"Playfair Display", serif;
       font-weight:700;
-      font-size: 20px;
+      font-size:18px;
       line-height:1.2;
-      margin: 18px 0 8px;
-      color: rgba(17,17,17,.92);
+      margin-bottom:6px;
+      color:rgba(17,17,17,.92);
     }
-    p{ margin: 10px 0; color: rgba(17,17,17,.84); }
-    ul, ol{
-      margin: 12px 0 14px 20px;
-      color: rgba(17,17,17,.84);
-      display:grid;
-      gap: 8px;
-    }
-    li{ margin-left: 6px; }
+    .step-body p{ margin:0; color:rgba(17,17,17,.76); font-size:15px; }
+    .step-body ul{ margin:8px 0 0 18px; font-size:15px; }
 
-    .pill{
-      display:inline-flex;
-      align-items:center;
-      gap:10px;
-      padding: 10px 12px;
-      border-radius: 14px;
-      border: 1px solid rgba(17,17,17,.10);
-      background: rgba(255,255,255,.55);
-      box-shadow: 0 10px 30px rgba(0,0,0,.06);
-      margin: 10px 0 6px;
-      font-weight: 700;
+    .tip{
+      margin:20px 0 10px;
+      padding:14px 16px;
+      border-radius:16px;
+      background:rgba(31,61,43,.06);
+      border:1px solid rgba(31,61,43,.16);
+      color:rgba(17,17,17,.80);
     }
-    .pill small{
-      font-weight: 600;
-      color: rgba(17,17,17,.62);
-    }
+    .tip strong{ color:var(--green); }
 
     .card{
-      margin: 28px 0 0;
-      padding: 18px 16px;
-      border-radius: var(--radius-2);
-      border: 1px solid rgba(17,17,17,.10);
-      background: rgba(255,255,255,.55);
-      box-shadow: var(--shadow-soft);
+      margin:30px 0 0;
+      padding:20px 18px;
+      border-radius:var(--radius-2);
+      border:1px solid rgba(17,17,17,.10);
+      background:rgba(255,255,255,.55);
+      box-shadow:var(--shadow-soft);
     }
-    .card h3{
-      font-family:"Playfair Display", serif;
-      font-size: 20px;
-      margin-bottom: 8px;
-      line-height:1.15;
-      color: var(--green);
-    }
-    .card p{ margin: 0 0 12px; color: rgba(17,17,17,.74); }
+    .card h3{ font-family:"Playfair Display",serif; font-size:20px; margin-bottom:8px; line-height:1.15; color:var(--green); }
+    .card p{ margin:0 0 14px; color:rgba(17,17,17,.74); }
 
-    footer{
-      padding: 42px 0;
-      border-top: 1px solid rgba(17,17,17,.08);
-      color: rgba(17,17,17,.72);
-      font-size: 13px;
-    }
-
-    /* Petit bloc "A retenir" */
-    .note{
-      margin: 18px 0 14px;
-      padding: 14px 14px 14px 16px;
-      border-radius: 16px;
-      background: rgba(31,61,43,.06);
-      border: 1px solid rgba(31,61,43,.16);
-    }
-    .note strong{ color: var(--green); }
+    footer{ padding:42px 0; border-top:1px solid rgba(17,17,17,.08); color:rgba(17,17,17,.72); font-size:13px; }
 
     .article-date{ font-size:13px; color:rgba(17,17,17,.48); margin-bottom:18px; letter-spacing:.2px; }
     .share-block{ margin:36px 0 0; padding:22px 0 0; border-top:1px solid rgba(17,17,17,.09); }
@@ -328,14 +242,12 @@
 </head>
 
 <body>
-  <!-- HEADER identique blog -->
   <header class="topbar">
     <div class="wrap">
       <nav class="nav" aria-label="Navigation principale">
         <a class="brand" href="../index.html" aria-label="Retour accueil">
           <img class="brand-logo" src="../Photos/logo-header-circle.png" alt="ELOK">
         </a>
-
         <button class="hamburger" id="openDrawer" aria-label="Ouvrir le menu" aria-controls="drawer" aria-expanded="false">
           <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
@@ -345,7 +257,6 @@
     </div>
   </header>
 
-  <!-- Drawer -->
   <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
   <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu">
     <div class="drawer-head">
@@ -359,15 +270,12 @@
         </svg>
       </button>
     </div>
-
-    <!-- Liens identiques blog -->
     <a href="../index.html#concept">Concept</a>
     <a href="../index.html#services">Prestations</a>
     <a href="../index.html#methode">Méthode</a>
     <a href="../index.html#avis">Avis</a>
     <a class="active" href="../blog.html">Blog</a>
     <a href="../index.html#contact">Contact</a>
-
     <div class="drawer-actions">
       <a class="btn" href="mailto:contact@elok.fr">contact@elok.fr</a>
       <a class="btn primary" href="../index.html#contact">Confier mon bien</a>
@@ -378,17 +286,14 @@
     <section class="hero">
       <div class="wrap">
         <a class="back" href="../blog.html"><span>← Retour au blog</span></a>
-
-        <div class="kicker">Airbnb · Algorithme · 2026</div>
-        <div class="article-date">Publié le 11 mars 2026</div>
-        <h1>Algorithme Airbnb 2026 : ce qui a vraiment changé et comment dominer les classements</h1>
-
+        <div class="kicker">Ménage · Gestion · Conciergerie</div>
+        <div class="article-date">Publié le 3 décembre 2025</div>
+        <h1>Comment faire un bon ménage entre deux séjours</h1>
         <p class="lead">
-          Chaque année, Airbnb fait évoluer son algorithme. En 2026, le changement est particulièrement significatif :
-          de nombreux hôtes constatent une baisse de réservations alors que leur logement n’a pas changé.
-          La raison ? <strong>La logique de classement a basculé.</strong> Voici ce que les meilleurs hôtes appliquent — et que 95 % ignorent encore.
+          Gérer une propriété entre deux réservations est un art qui combine rapidité et rigueur.
+          Voici la méthode ELOK pour garantir un hébergement impeccable à chaque arrivée,
+          sans perdre de temps.
         </p>
-
         <div class="cover" role="img" aria-label="Illustration de l'article"></div>
         <div class="share-block">
           <p class="share-label">Partager cet article</p>
@@ -421,111 +326,129 @@
 
     <section class="article">
       <div class="wrap">
+
         <div class="quote">
-          En 2026, Airbnb n’est plus un “classement des plus beaux logements” : c’est un <strong>moteur de sélection</strong> qui choisit
-          l’annonce la plus probable de satisfaire <strong>un voyageur précis</strong>, <strong>à un moment précis</strong>.
+          Un ménage réussi ne se remarque pas — c'est précisément ça, l'excellence.
+          Chaque détail compte pour transformer un simple logement en une expérience mémorable.
         </div>
 
-        <h2>🔄 La grande nouveauté : une logique de sélection, pas d’affichage</h2>
+        <div class="steps">
+
+          <div class="step">
+            <div class="step-num">1</div>
+            <div class="step-body">
+              <h3>Préparer un kit de ménage complet</h3>
+              <p>Avant de commencer, tout doit être à portée de main. Un kit bien organisé vous fait gagner un temps précieux.</p>
+              <ul>
+                <li>Chiffons en microfibre (plusieurs couleurs pour éviter la contamination croisée)</li>
+                <li>Aspirateur et balai</li>
+                <li>Produits multi-surfaces, nettoyant vitres et désinfectant</li>
+                <li>Sacs poubelle et sacs recyclage</li>
+                <li>Gants et éponges</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="step-num">2</div>
+            <div class="step-body">
+              <h3>Ventiler toutes les pièces en premier</h3>
+              <p>Ouvrez toutes les fenêtres avant de commencer. L'air circule pendant que vous nettoyez, rafraîchit naturellement l'espace et élimine les odeurs sans avoir besoin de masquer avec des produits chimiques.</p>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="step-num">3</div>
+            <div class="step-body">
+              <h3>Commencer par le désencombrement</h3>
+              <p>Retirez tout ce que les précédents locataires ont laissé : emballages, aliments, objets oubliés. Jetez ou recyclez. Cette étape libère l'espace et révèle ce qui nécessite attention avant de passer au nettoyage proprement dit.</p>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="step-num">4</div>
+            <div class="step-body">
+              <h3>Nettoyer les zones stratégiques</h3>
+              <p>Ce sont les pièces les plus scrutées par les voyageurs. Aucune zone ne doit être négligée.</p>
+              <ul>
+                <li><strong>Cuisine :</strong> appareils électroménagers (micro-ondes, plaques, réfrigérateur), plan de travail, évier, torchons changés.</li>
+                <li><strong>Salle de bain :</strong> toilettes, lavabo et douche désinfectés, serviettes et tapis de bain remplacés, savon et papier toilette réapprovisionnés.</li>
+                <li><strong>Chambres :</strong> linge de lit changé, oreillers secoués, couvertures propres et bien pliées, aspiration sous les lits.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="step-num">5</div>
+            <div class="step-body">
+              <h3>Nettoyer les sols de haut en bas</h3>
+              <p>Passez l'aspirateur dans toutes les pièces en insistant sur les coins et sous les meubles. Terminez par la serpillière avec un produit désinfectant — une bonne odeur de propreté est le premier signe que les voyageurs remarquent en entrant.</p>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="step-num">6</div>
+            <div class="step-body">
+              <h3>Soigner les détails souvent oubliés</h3>
+              <p>Ce sont eux qui font la différence entre un ménage "correct" et un ménage "professionnel".</p>
+              <ul>
+                <li>Interrupteurs, poignées de porte, télécommandes — essuyés et désinfectés</li>
+                <li>Placards et tiroirs — vérifiés et rangés</li>
+                <li>Sacs poubelle changés, consommables remplacés (savon, shampoing, café…)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="step-num">7</div>
+            <div class="step-body">
+              <h3>Finitions et mise en valeur</h3>
+              <p>Le ménage terminé, préparez l'hébergement comme une chambre d'hôtel :</p>
+              <ul>
+                <li>Linge de lit et serviettes pliés avec soin et disposés harmonieusement (linge hôtelier <a href="https://linge-direct.fr/gestion-linge-conciergerie-airbnb/">Linge Direct</a>, avec un stock de rotation par logement)</li>
+                <li>Désodorisant léger vaporisé dans chaque pièce</li>
+                <li>Petits détails d'accueil : brochures locales, fleurs fraîches, livret d'accueil à portée de main</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="step-num">8</div>
+            <div class="step-body">
+              <h3>Dernière vérification avant de partir</h3>
+              <p>Faites un tour complet du logement avant de fermer la porte. Vérifiez chaque pièce, fermez les fenêtres, éteignez les lumières. Un regard frais à la fin permet de repérer ce qu'on a pu manquer pendant le nettoyage.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="tip">
+          <strong>Astuce ELOK :</strong> commencez toujours par les pièces humides (salle de bain, cuisine) et finissez par les chambres et le salon.
+          Les produits désinfectants ont besoin de temps pour agir — appliquez-les en premier, nettoyez d'autres zones, puis revenez essuyer.
+        </div>
+
+        <h2>Pourquoi ce processus est non négociable</h2>
         <p>
-          Jusqu’à récemment, l’algorithme ressemblait à un système de points : plus d’équipements, plus de photos,
-          plus d’avis = meilleur classement. Cette logique est révolue.
+          Sur Airbnb, la propreté est le critère n°1 dans les avis et l'un des facteurs les plus pondérés
+          par l'algorithme pour le classement. Un logement impeccable génère des avis 5 étoiles,
+          améliore votre note globale et augmente mécaniquement votre taux d'occupation.
         </p>
-        <p class="note">
-          <strong>À retenir :</strong> un logement très qualitatif peut perdre en visibilité s’il n’est pas clairement positionné.
-          Airbnb favorise la pertinence et la satisfaction “prévisible” plutôt que la simple attractivité.
-        </p>
-
-        <h2>📉 Ce qui ne fonctionne plus (et qu’on croyait essentiel)</h2>
-        <ul>
-          <li>Faire des modifications superficielles pour “signaler” une activité récente</li>
-          <li>Créer des annonces trop polyvalentes (signal flou → conversion faible)</li>
-          <li>Baisser le prix dès que les réservations baissent, sans traiter la vraie cause</li>
-          <li>Accumuler des équipements sans cohérence avec le positionnement</li>
-        </ul>
-
-        <h2>✅ Les 8 facteurs clés du classement Airbnb 2026</h2>
-
-        <div class="pill">1) Taux de conversion <small>le signal n°1</small></div>
         <p>
-          Si votre annonce génère des clics mais peu de réservations, l’algorithme en déduit qu’elle ne correspond pas aux attentes.
-          Résultat : <strong>visibilité en baisse</strong>.
+          À l'inverse, un seul commentaire négatif sur la propreté peut faire chuter votre classement
+          et décourager des dizaines de futurs voyageurs. <strong>Le ménage n'est pas une tâche secondaire —
+          c'est le socle de votre réputation en ligne.</strong>
         </p>
-
-        <div class="pill">2) Cohérence de l’expérience <small>tenir la promesse</small></div>
-        <p>
-          Airbnb privilégie les annonces qui délivrent exactement ce qu’elles promettent, de manière stable.
-          Une annonce “waouh” mais incohérente dans l’exécution sera désavantagée face à une annonce plus simple mais fiable.
-        </p>
-
-        <div class="pill">3) Réactivité de l’hôte <small>moins d’1h</small></div>
-        <p>
-          Un taux de réponse excellent (idéalement 100 %) et un délai inférieur à une heure envoient un signal fort de fiabilité.
-          Plus vous êtes rapide, plus Airbnb vous “fait confiance”.
-        </p>
-
-        <div class="pill">4) Positionnement précis <small>ultra-local</small></div>
-        <p>
-          L’algorithme analyse vos textes pour détecter des références géographiques précises.
-          Évitez “bien situé” ou “proche des commodités”. Préférez des repères concrets :
-          <em>“À 300 m du…”</em>, <em>“À 10 min à pied de…”</em>.
-        </p>
-
-        <div class="pill">5) Qualité des photos <small>preuves à l’appui</small></div>
-        <p>
-          En 2026, l’IA d’Airbnb vérifie la cohérence entre équipements cochés et photos.
-          <strong>Chaque équipement premium doit être visible et identifiable</strong> (Nespresso, Sonos, etc.).
-        </p>
-
-        <div class="pill">6) Badge “Coup de Cœur Voyageurs” <small>filtre primaire</small></div>
-        <p>
-          Ce badge est devenu un filtre majeur : il peut multiplier la visibilité d’une annonce.
-          Il se gagne par la régularité : notes élevées, expérience cohérente, fiabilité dans la durée.
-        </p>
-
-        <div class="pill">7) Politique d’annulation flexible <small>réassurance</small></div>
-        <p>
-          Les politiques souples sont favorisées : elles réduisent le risque perçu côté voyageur et améliorent la conversion.
-        </p>
-
-        <div class="pill">8) Tarification compétitive et dynamique <small>prix total</small></div>
-        <p>
-          Le prix total reste un critère majeur. Airbnb compare vos tarifs aux annonces similaires de la zone.
-          Une tarification dynamique adaptée à la saison et à la demande améliore à la fois réservations et visibilité.
-        </p>
-
-        <h2>🚀 3 actions concrètes à mettre en place cette semaine</h2>
-        <ol>
-          <li>
-            <strong>Audit photo (30 min)</strong> : chaque équipement coché doit apparaître sur au moins une photo.
-            Testez votre photo principale : déclenche-t-elle une émotion ou montre-t-elle juste une pièce “vide” ?
-          </li>
-          <li>
-            <strong>Repositionnez votre annonce</strong> : identifiez votre voyageur idéal.
-            Réécrivez titre + description pour ce profil, plutôt que d’essayer de plaire à tout le monde.
-          </li>
-          <li>
-            <strong>Activez la réservation instantanée</strong> : c’est l’un des signaux de réactivité les plus forts.
-            Si ce n’est pas encore fait, c’est le moment.
-          </li>
-        </ol>
-
-        <h2>En résumé</h2>
-        <p>
-          L’algorithme Airbnb 2026 ne récompense plus les annonces les plus “belles” ou les plus “complètes”.
-          Il récompense les systèmes fiables : ceux qui tiennent leur promesse, satisfont des voyageurs précis
-          et génèrent une expérience cohérente dans la durée.
-        </p>
-        <p><strong>Avez-vous déjà ajusté votre annonce à ces nouveaux critères ?</strong></p>
 
         <div class="card">
-          <h3>👉 Propriétaire à Gien ou dans le Giennois ?</h3>
+          <h3>Vous préférez déléguer cette étape ?</h3>
           <p>
-            Remplissez notre formulaire de contact pour recevoir gratuitement une estimation personnalisée
-            du potentiel locatif de votre bien avec ELOK. <strong>C’est sans engagement.</strong>
+            ELOK prend en charge l'intégralité du ménage entre chaque séjour : protocole professionnel,
+            produits certifiés, vérification photo avant chaque arrivée. Votre logement est toujours
+            prêt à accueillir, sans que vous ayez à vous déplacer.
           </p>
-          <a class="btn primary" href="../index.html#contact">Recevoir mon estimation →</a>
+          <a class="btn primary" href="../index.html#contact">Confier mon bien à ELOK →</a>
         </div>
+
       </div>
     </section>
 
@@ -556,31 +479,22 @@
 
       function openDrawer(){
         body.classList.add('drawer-open');
-        openBtn?.setAttribute('aria-expanded', 'true');
-        backdrop.setAttribute('aria-hidden', 'false');
-        body.style.position = 'fixed';
-        body.style.width = '100%';
+        openBtn?.setAttribute('aria-expanded','true');
+        backdrop.setAttribute('aria-hidden','false');
+        body.style.position='fixed'; body.style.width='100%';
       }
       function closeDrawer(){
         body.classList.remove('drawer-open');
-        openBtn?.setAttribute('aria-expanded', 'false');
-        backdrop.setAttribute('aria-hidden', 'true');
-        body.style.position = '';
-        body.style.width = '';
+        openBtn?.setAttribute('aria-expanded','false');
+        backdrop.setAttribute('aria-hidden','true');
+        body.style.position=''; body.style.width='';
       }
 
       openBtn?.addEventListener('click', openDrawer);
       closeBtn?.addEventListener('click', closeDrawer);
       backdrop?.addEventListener('click', closeDrawer);
-
-      document.addEventListener('keydown', (e) => {
-        if(e.key === 'Escape' && body.classList.contains('drawer-open')) closeDrawer();
-      });
-
-      drawer?.addEventListener('click', (e) => {
-        const a = e.target.closest('a');
-        if(a) closeDrawer();
-      });
+      document.addEventListener('keydown',(e)=>{ if(e.key==='Escape'&&body.classList.contains('drawer-open')) closeDrawer(); });
+      drawer?.addEventListener('click',(e)=>{ const a=e.target.closest('a'); if(a) closeDrawer(); });
     })();
   </script>
 

@@ -1,11 +1,12 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
-  <title>Préparez la saison touristique 2026 à Gien · ELOK</title>
-  <meta name="description" content="Saison touristique 2026 à Gien : optimisation annonce, maintenance, événements locaux, expérience voyageurs et conciergerie pour maximiser vos réservations." />
-  <link rel="canonical" href="https://elok.fr/Blog/Preparez-la-saison-touristique-2026-a-Gien.html" />
+  <title>Changer de conciergerie Airbnb : comment faire sans perdre vos réservations · ELOK</title>
+  <meta name="description" content="Vous souhaitez changer de conciergerie pour votre location courte durée ? Découvrez comment réussir cette transition sans perdre vos avis, vos réservations ni votre visibilité." />
+  <link rel="canonical" href="https://elok.fr/blog/changer-de-conciergerie-comment-faire-sans-perdre-vos-reservations.html" />
 
   <link rel="icon" type="image/png" sizes="32x32" href="../Photos/favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="../Photos/favicon-16.png">
@@ -38,9 +39,6 @@
     a{ color: inherit; text-decoration:none; }
     .wrap{ max-width: var(--max); margin:0 auto; padding: 0 18px; }
 
-    /* =========================
-       HEADER (identique articles)
-       ========================= */
     .topbar{
       position:sticky; top:0; z-index:60;
       padding: 14px 0;
@@ -51,8 +49,16 @@
       padding-left: max(12px, env(safe-area-inset-left));
       padding-right: max(12px, env(safe-area-inset-right));
     }
-    .nav{ display:flex; align-items:center; justify-content:space-between; gap: 12px; }
-    .brand{ display:flex; align-items:center; gap:10px; min-width:0; }
+    .nav{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap: 12px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:10px;
+      min-width:0;
+    }
     .brand-logo{
       height:28px; width:28px;
       border-radius:50%;
@@ -72,7 +78,6 @@
     }
     .hamburger svg{ width:20px; height:20px; }
 
-    /* Drawer */
     .drawer-backdrop{
       position:fixed; inset:0;
       background: rgba(17,17,17,.42);
@@ -148,9 +153,7 @@
     .drawer-open .drawer-backdrop{ opacity:1; pointer-events:auto; }
     .drawer-open .drawer{ transform: translateX(0); }
 
-    /* =========================
-       ARTICLE
-       ========================= */
+    /* ARTICLE */
     .hero{ padding: 34px 0 10px; }
     .back{
       display:inline-flex;
@@ -171,6 +174,7 @@
       color: rgba(17,17,17,.58);
       margin-bottom: 10px;
     }
+
     h1{
       font-family:"Playfair Display", serif;
       font-weight:700;
@@ -182,16 +186,10 @@
     .lead{
       color: rgba(17,17,17,.72);
       font-size: 18px;
-      max-width: 78ch;
+      max-width: 74ch;
       margin-top: 8px;
     }
-    .meta-line{
-      margin-top: 10px;
-      color: rgba(17,17,17,.62);
-      font-size: 13px;
-    }
 
-    /* ✅ Change la photo ici si tu veux */
     .cover{
       margin: 22px 0 26px;
       border-radius: var(--radius-2);
@@ -200,7 +198,7 @@
       border: 1px solid rgba(17,17,17,.08);
       background:
         linear-gradient(180deg, rgba(17,17,17,.10), rgba(17,17,17,.30)),
-        url("../Photos/photo6.jpg") center/cover no-repeat;
+        url("../Photos/PHOTO1.png") center/cover no-repeat;
       min-height: 240px;
     }
     @media (max-width: 560px){
@@ -232,9 +230,9 @@
     h3{
       font-family:"Playfair Display", serif;
       font-weight:700;
-      font-size: 18px;
+      font-size: 20px;
       line-height:1.2;
-      margin: 16px 0 6px;
+      margin: 18px 0 8px;
       color: rgba(17,17,17,.92);
     }
     p{ margin: 10px 0; color: rgba(17,17,17,.84); }
@@ -246,25 +244,22 @@
     }
     li{ margin-left: 6px; }
 
-    .note{
-      margin: 14px 0 10px;
-      padding: 14px 14px 14px 16px;
-      border-radius: 16px;
-      background: rgba(31,61,43,.06);
-      border: 1px solid rgba(31,61,43,.16);
-    }
-    .note strong{ color: var(--green); }
-
-    .checklist{
-      margin: 18px 0 0;
-      padding: 16px 16px;
-      border-radius: var(--radius-2);
+    .pill{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding: 10px 12px;
+      border-radius: 14px;
       border: 1px solid rgba(17,17,17,.10);
       background: rgba(255,255,255,.55);
-      box-shadow: var(--shadow-soft);
+      box-shadow: 0 10px 30px rgba(0,0,0,.06);
+      margin: 10px 0 6px;
+      font-weight: 700;
     }
-    .checklist h3{ margin-top: 0; color: var(--green); }
-    .checklist ul{ margin-left: 18px; }
+    .pill small{
+      font-weight: 600;
+      color: rgba(17,17,17,.62);
+    }
 
     .card{
       margin: 28px 0 0;
@@ -289,6 +284,42 @@
       color: rgba(17,17,17,.72);
       font-size: 13px;
     }
+
+    .note{
+      margin: 18px 0 14px;
+      padding: 14px 14px 14px 16px;
+      border-radius: 16px;
+      background: rgba(31,61,43,.06);
+      border: 1px solid rgba(31,61,43,.16);
+    }
+    .note strong{ color: var(--green); }
+
+    .checklist{
+      margin: 14px 0 20px;
+      display:grid;
+      gap: 10px;
+    }
+    .checklist-item{
+      display:flex;
+      align-items:flex-start;
+      gap: 10px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: rgba(255,255,255,.50);
+      border: 1px solid rgba(17,17,17,.08);
+    }
+    .checklist-item .icon{
+      flex-shrink:0;
+      width: 22px; height: 22px;
+      border-radius: 50%;
+      background: var(--green);
+      color: #fff;
+      display:flex; align-items:center; justify-content:center;
+      font-size: 12px;
+      font-weight: 700;
+      margin-top: 1px;
+    }
+    .checklist-item p{ margin:0; }
 
     .article-date{ font-size:13px; color:rgba(17,17,17,.48); margin-bottom:18px; letter-spacing:.2px; }
     .share-block{ margin:36px 0 0; padding:22px 0 0; border-top:1px solid rgba(17,17,17,.09); }
@@ -365,17 +396,14 @@
       <div class="wrap">
         <a class="back" href="../blog.html"><span>← Retour au blog</span></a>
 
-        <div class="kicker">Gien · Saison touristique · 2025</div>
-        <div class="article-date">Publié le 18 mars 2026</div>
-        <h1>Préparez la saison touristique 2025 à Gien : nos conseils pour maximiser vos réservations</h1>
+        <div class="kicker">Conciergerie · Transition · Location courte durée</div>
+        <div class="article-date">Publié le 10 décembre 2025</div>
+        <h1>Changer de conciergerie : comment réussir la transition sans perdre vos réservations</h1>
 
         <p class="lead">
-          La saison touristique 2025 approche à grands pas. Pour un propriétaire en location courte durée à Gien,
-          l’anticipation fait toute la différence : plus de visibilité, plus de réservations, et de meilleurs avis.
-          Voici une méthode simple et concrète pour arriver prêt — et performer.
+          Vous n'êtes plus satisfait de votre conciergerie actuelle mais vous hésitez à changer par peur de perdre vos avis, vos réservations en cours ou votre visibilité sur Airbnb ?
+          <strong>Ces craintes sont légitimes — mais elles ne doivent pas vous bloquer.</strong> Voici comment opérer cette transition en toute sérénité.
         </p>
-
-        <div class="meta-line">Article publié le <strong>26 avril 2025</strong></div>
 
         <div class="cover" role="img" aria-label="Illustration de l'article"></div>
         <div class="share-block">
@@ -410,135 +438,134 @@
     <section class="article">
       <div class="wrap">
         <div class="quote">
-          Une saison réussie se joue <strong>avant</strong> la saison : annonce optimisée, logement impeccable, expérience fluide,
-          et communication claire.
+          Changer de conciergerie, ce n'est pas repartir de zéro. C'est <strong>reprendre le contrôle</strong> de votre bien
+          et choisir un partenaire à la hauteur de vos ambitions.
         </div>
 
-        <h2>1) Optimisez votre annonce en ligne</h2>
+        <h2>Pourquoi les propriétaires hésitent à changer</h2>
         <p>
-          Votre annonce est votre vitrine. En 2026, l’enjeu n’est plus “d’être présent” mais d’être <strong>désirable</strong>
-          et <strong>cohérent</strong> : une promesse claire, qui se transforme en réservations.
+          La plupart des propriétaires restent avec une conciergerie décevante bien plus longtemps que nécessaire.
+          Les raisons avancées sont souvent les mêmes :
+        </p>
+        <ul>
+          <li>Peur de perdre les avis accumulés sur l'annonce</li>
+          <li>Réservations déjà confirmées qu'il faut honorer</li>
+          <li>Peur d'une période de "creux" pendant la transition</li>
+          <li>Méconnaissance du processus de transfert de gestion</li>
+          <li>Clause de préavis contractuelle à respecter</li>
+        </ul>
+        <p>
+          Ces freins sont compréhensibles. Mais dans la majorité des cas, <strong>le coût de l'inaction dépasse largement le coût du changement.</strong>
+          Une mauvaise gestion érode votre réputation, vos avis et votre rentabilité mois après mois.
         </p>
 
-        <h3>✅ Photos de qualité</h3>
+        <h2>Les signaux qui indiquent qu'il est temps de changer</h2>
+        <p class="note">
+          <strong>Bonne question à se poser :</strong> si vous confiiez votre bien aujourd'hui à cette conciergerie pour la première fois,
+          signeriez-vous à nouveau avec elle ?
+        </p>
+        <ul>
+          <li>Taux d'occupation en baisse sans explication claire</li>
+          <li>Avis négatifs liés à la propreté ou à l'accueil des voyageurs</li>
+          <li>Absence de reporting ou de transparence sur les revenus</li>
+          <li>Réactivité insuffisante face aux incidents (pannes, urgences)</li>
+          <li>Aucun travail d'optimisation de l'annonce ou de la tarification</li>
+          <li>Sentiment d'être un dossier parmi d'autres, sans suivi personnalisé</li>
+        </ul>
+
+        <h2>Ce que vous gardez en changeant de conciergerie</h2>
         <p>
-          Remplacez les photos sombres, en contre-jour ou “grand angle excessif”. Une série efficace contient :
-          photo principale “waouh”, salon, chambre(s), cuisine, salle de bain, entrée, extérieurs, et 2–3 détails premium
-          (machine à café, literie, coin bureau, etc.).
+          Bonne nouvelle : <strong>vous êtes propriétaire de votre annonce Airbnb.</strong> Vos avis, votre historique, vos étoiles vous appartiennent.
+          Ils sont attachés à l'annonce, pas à la conciergerie.
+        </p>
+        <p>
+          Concrètement, lors d'un changement de gestionnaire :
+        </p>
+        <ul>
+          <li>Vos avis 5 étoiles restent visibles sur votre annonce</li>
+          <li>Votre note globale est conservée</li>
+          <li>Vos réservations confirmées peuvent être transférées ou honorées selon le calendrier convenu</li>
+          <li>Votre annonce peut être optimisée et relancée sans repartir de zéro</li>
+        </ul>
+
+        <h2>Les étapes d'une transition réussie</h2>
+
+        <div class="pill">Étape 1 <small>Vérifiez votre contrat actuel</small></div>
+        <p>
+          Avant tout, lisez votre contrat de gestion en cours. Identifiez la durée du préavis (souvent 1 à 3 mois),
+          les conditions de résiliation et les éventuelles pénalités. La plupart des contrats sont résiliables à tout moment
+          avec le préavis prévu.
         </p>
 
-        <h3>✅ Description orientée bénéfices</h3>
+        <div class="pill">Étape 2 <small>Choisissez votre nouvelle conciergerie avant de résilier</small></div>
         <p>
-          Mettez en avant ce que le voyageur gagne : tranquillité, accès facile, stationnement, proximité Loire / château,
-          logement adapté aux familles, aux pros, ou aux couples. Structure idéale : <strong>3 bénéfices</strong> en haut,
-          puis une description pièce par pièce, puis les infos pratiques.
+          Ne résiliez pas dans le vide. Identifiez d'abord votre futur partenaire, rencontrez-le, et assurez-vous qu'il comprend
+          vos objectifs. Un bon prestataire vous accompagnera dans la transition et coordonnera le calendrier avec vous.
         </p>
 
-        <h3>✅ Tarification adaptée à la demande</h3>
+        <div class="pill">Étape 3 <small>Planifiez le transfert pendant une période creuse</small></div>
         <p>
-          Analysez les prix autour de Gien selon les périodes (week-ends, ponts, vacances scolaires, événements).
-          L’objectif : un prix “juste” qui convertit, sans brader. Pensez aussi au <strong>prix total</strong>
-          (frais de ménage / options) qui impacte fortement la décision.
+          Idéalement, effectuez la transition entre deux saisons ou en basse saison. Cela permet de préparer l'annonce,
+          faire un ménage de fond, mettre à jour les photos et relancer l'optimisation sans pression.
         </p>
 
-        <h3>✅ Avis clients</h3>
+        <div class="pill">Étape 4 <small>Récupérez l'accès à votre annonce</small></div>
         <p>
-          Les avis sont un accélérateur de conversion. Après le séjour, envoyez un message simple, chaleureux,
-          et orienté feedback (“si tout était conforme, un avis nous aide énormément”).
+          Si votre conciergerie actuelle co-gère votre annonce, vous devez récupérer les accès (identifiants, co-hôte supprimé)
+          pour les transmettre à votre nouvelle conciergerie. ELOK vous accompagne dans cette démarche étape par étape.
         </p>
 
+        <div class="pill">Étape 5 <small>Préparez votre bien pour une relance optimisée</small></div>
+        <p>
+          C'est l'occasion idéale pour remettre à plat votre annonce : nouvelles photos professionnelles, refonte du titre et de la description,
+          mise à jour de la tarification dynamique. Un bien "relancé" peut regagner en visibilité très rapidement.
+        </p>
+
+        <h2>Checklist : êtes-vous prêt à changer ?</h2>
         <div class="checklist">
-          <h3>Check-list rapide annonce (30 minutes)</h3>
-          <ul>
-            <li>Photo principale : lumineuse, émotionnelle, lisible sur mobile</li>
-            <li>Titre : cible claire (ex. “Maison calme proche Loire + parking”)</li>
-            <li>Équipements : uniquement ceux réellement présents + visibles en photo</li>
-            <li>Description : bénéfices + repères concrets (à X min de…)</li>
-            <li>Tarifs : cohérents avec la saison et le marché</li>
-          </ul>
+          <div class="checklist-item">
+            <div class="icon">✓</div>
+            <p>J'ai relu mon contrat et identifié la durée de préavis</p>
+          </div>
+          <div class="checklist-item">
+            <div class="icon">✓</div>
+            <p>J'ai contacté et sélectionné ma nouvelle conciergerie</p>
+          </div>
+          <div class="checklist-item">
+            <div class="icon">✓</div>
+            <p>J'ai choisi une période de transition avec peu de réservations en cours</p>
+          </div>
+          <div class="checklist-item">
+            <div class="icon">✓</div>
+            <p>J'ai récupéré ou suis en train de récupérer l'accès complet à mon annonce</p>
+          </div>
+          <div class="checklist-item">
+            <div class="icon">✓</div>
+            <p>Mon bien est prêt pour une remise en état complète avant relance</p>
+          </div>
         </div>
 
-        <h2>2) Anticipez l’entretien et la maintenance</h2>
+        <h2>Et après la transition ?</h2>
         <p>
-          Un logement bien entretenu génère de meilleurs avis, plus de réservations et moins de stress.
-          Avant la haute saison, faites une revue “hôtel” : tout doit être fonctionnel, propre, et agréable.
+          Une fois la transition effectuée, les biens gérés par une conciergerie sérieuse retrouvent généralement
+          leur niveau de performance en 4 à 8 semaines, voire le dépassent.
+          L'algorithme Airbnb est réactif : une annonce optimisée, des réponses rapides et de bonnes notes
+          remontent rapidement dans les classements.
         </p>
-        <ul>
-          <li>Contrôle équipements : chauffe-eau, plaques, four, frigo, cafetière, Wi-Fi, TV</li>
-          <li>Petites réparations : joints, poignées, portes, luminaires, rideaux, prises</li>
-          <li>Rafraîchissement déco : coussins, plaid, cadres, plantes, luminaires (effet “neuf” immédiat)</li>
-          <li>Propreté irréprochable : vitres, plinthes, poussières, salle de bain, linge</li>
-        </ul>
-
-        <div class="note">
-          <strong>Astuce ELOK :</strong> un “reset” linge et literie (alèses, oreillers, couette, parure) avant saison
-          augmente les avis “propreté” et “confort” plus que n’importe quelle petite déco. Pour équiper vos lits en linge de qualité hôtelière, pensez à <a href="https://linge-direct.fr/linge-gite-location-saisonniere/">Linge Direct, linge de lit pour gîtes et locations saisonnières</a>.
-        </div>
-
-        <h2>3) Mettez en avant les événements et activités locales</h2>
         <p>
-          Les voyageurs ne réservent pas seulement un logement : ils réservent un <strong>programme</strong>.
-          Donnez-leur des raisons de choisir Gien (et votre annonce) plutôt qu’une autre destination.
-        </p>
-        <ul>
-          <li>Événements : Fête de la Loire, marchés, brocantes, animations saisonnières</li>
-          <li>Incontournables : Château de Gien, balades en bord de Loire, nature et points de vue</li>
-          <li>Expériences : dégustations, producteurs locaux, restaurants, activités famille</li>
-        </ul>
-        <p>
-          L’idéal : un guide de séjour clair et “actionnable” (adresses + horaires + trajets + recommandations).
-        </p>
-
-        <h2>4) Facilitez l’expérience de vos voyageurs</h2>
-        <p>
-          Une expérience fluide = moins de messages = meilleurs avis. Les 3 piliers : entrée simple, informations claires,
-          et petites attentions.
-        </p>
-
-        <h3>✅ Check-in / check-out simplifiés</h3>
-        <p>
-          L’entrée autonome (boîte à clés sécurisée ou serrure connectée) réduit les frictions et augmente la satisfaction,
-          surtout en arrivées tardives.
-        </p>
-
-        <h3>✅ Guide de bienvenue</h3>
-        <p>
-          Donnez les infos essentielles : Wi-Fi, parking, règles, tri, chauffage, équipements, contacts d’urgence,
-          et “comment profiter du logement”.
-        </p>
-
-        <h3>✅ Petites attentions qui marquent</h3>
-        <p>
-          Un panier d’accueil avec 2–3 produits locaux, une bouteille d’eau, un café de qualité, et un mot personnalisé :
-          ce sont de petits coûts pour un grand impact sur les avis.
-        </p>
-
-        <h2>5) Travaillez avec une conciergerie pour une gestion efficace</h2>
-        <p>
-          La haute saison demande une organisation quasi professionnelle : réactivité, ménage, planning, maintenance,
-          tarification, et gestion des imprévus. Déléguer à une conciergerie comme ELOK vous permet de garder la performance
-          sans y passer vos soirées.
-        </p>
-        <ul>
-          <li>Gestion des réservations + messages voyageurs</li>
-          <li>Coordination ménage &amp; contrôle qualité</li>
-          <li>Maintenance &amp; interventions rapides</li>
-          <li>Optimisation prix et calendrier selon la demande</li>
-        </ul>
-
-        <h2>Conclusion</h2>
-        <p>
-          En anticipant dès maintenant, vous mettez toutes les chances de votre côté pour une saison 2026 réussie à Gien :
-          une annonce qui convertit, un logement impeccable, une expérience fluide, et un discours orienté “séjour”.
+          <strong>Le changement de conciergerie est souvent le déclic qui permet à des propriétaires
+          de multiplier leurs revenus locatifs</strong> — non pas parce que le marché a changé,
+          mais parce que leur bien est enfin géré avec la rigueur qu'il mérite.
         </p>
 
         <div class="card">
-          <h3>Vous êtes propriétaire à Gien ou dans le Giennois&nbsp;?</h3>
+          <h3>👉 Vous envisagez de changer de conciergerie à Gien ou dans le Giennois ?</h3>
           <p>
-            Besoin d’un accompagnement sur-mesure pour maximiser vos réservations et votre rentabilité en 2026 ?
-            Contactez ELOK : on vous aide à optimiser votre annonce, votre expérience voyageurs, et votre pilotage.
+            ELOK accompagne les propriétaires dans toutes les étapes de la transition : résiliation,
+            récupération des accès, remise en état, optimisation de l'annonce et relance.
+            <strong>Premier échange gratuit, sans engagement.</strong>
           </p>
-          <a class="btn primary" href="../index.html#contact">Contacter ELOK →</a>
+          <a class="btn primary" href="../index.html#contact">Parler à un expert ELOK →</a>
         </div>
       </div>
     </section>
