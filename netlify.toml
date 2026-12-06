@@ -1,0 +1,7 @@
+# Desactive la reecriture automatique des liens par Netlify (Pretty URLs).
+# Liens, canonicals et sitemap utilisent tous la forme .html : ils doivent rester identiques en ligne.
+[build.processing]
+  skip_processing = false
+
+[build.processing.html]
+  pretty_urls = false
