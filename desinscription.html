@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Se désinscrire · ELOK</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/Photos/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/Photos/favicon-16.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --green:#1F3D2B;
+      --cream:#F6F4EF;
+      --ink:#111111;
+      --muted: rgba(17,17,17,.72);
+      --shadow-soft: 0 18px 55px rgba(0,0,0,.12);
+      --radius-2: 26px;
+      --max: 980px;
+    }
+    *{ box-sizing:border-box; margin:0; padding:0; }
+    body{
+      background: var(--cream);
+      color: var(--ink);
+      font-family: "DM Sans", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      min-height: 100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding: 32px 16px;
+    }
+    a{ color: inherit; text-decoration:none; }
+
+    .wrap{ width:min(var(--max), 100%); }
+    .card{
+      margin: 0 auto;
+      max-width: 720px;
+      background: rgba(255,255,255,.55);
+      border: 1px solid rgba(17,17,17,.10);
+      border-radius: var(--radius-2);
+      box-shadow: var(--shadow-soft);
+      padding: 26px;
+      position:relative;
+      overflow:hidden;
+    }
+    .badge{
+      display:inline-flex;
+      align-items:center;
+      gap: 10px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(31,61,43,.18);
+      background: rgba(31,61,43,.06);
+      color: rgba(17,17,17,.85);
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    h1{
+      font-family: "Playfair Display", serif;
+      font-weight: 700;
+      font-size: clamp(28px, 3.2vw, 42px);
+      line-height: 1.05;
+      margin-bottom: 10px;
+    }
+    p{
+      color: rgba(17,17,17,.78);
+      font-size: 16px;
+      line-height: 1.6;
+      margin-bottom: 18px;
+      max-width: 62ch;
+    }
+    .actions{
+      display:flex;
+      gap: 10px;
+      flex-wrap:wrap;
+      align-items:center;
+      margin-top: 8px;
+    }
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      padding: 12px 18px;
+      border-radius: 999px;
+      border: 1px solid rgba(31,61,43,.18);
+      font-weight: 600;
+      font-size: 14px;
+      cursor:pointer;
+      white-space:nowrap;
+      transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+    }
+    .btn.primary{
+      background: var(--green);
+      color: #fff;
+      border-color: rgba(31,61,43,.55);
+      box-shadow: 0 18px 45px rgba(31,61,43,.18);
+    }
+    .btn.primary:hover{ transform: translateY(-1px); }
+    .btn.ghost{
+      background: transparent;
+      color: var(--green);
+    }
+    .btn.ghost:hover{
+      background: rgba(31,61,43,.08);
+      transform: translateY(-1px);
+    }
+    .fine{
+      margin-top: 14px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    form{ display:flex; flex-direction:column; gap:12px; margin-top:6px; max-width:460px; }
+    label{ font-size:14px; font-weight:600; }
+    input[type=email]{ width:100%; padding:12px 14px; border-radius:14px; border:1px solid rgba(17,17,17,.18); background:#fff; font:inherit; font-size:16px; }
+    input[type=email]:focus{ outline:2px solid rgba(31,61,43,.35); border-color:var(--green); }
+  </style>
+  <!-- Google tags - GA4 + Google Ads -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-LFL02F4JRN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-LFL02F4JRN');
+    gtag('config', 'AW-17675031161');
+  </script>
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="badge">ELOK · lettre propriétaires</div>
+      <h1>Se désinscrire de la lettre mensuelle</h1>
+      <p>
+        Indiquez l’adresse email sur laquelle vous recevez la lettre ELOK.
+        Vous ne la recevrez plus à partir de l’envoi suivant.
+        Les messages liés à la gestion de votre logement ne sont pas concernés.
+      </p>
+      <form name="desinscription-lettre" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/desinscription-confirmee.html">
+        <input type="hidden" name="form-name" value="desinscription-lettre" />
+        <p style="display:none;">
+          <label>Ne pas remplir : <input name="bot-field" /></label>
+        </p>
+        <label for="email">Votre email</label>
+        <input id="email" name="email" type="email" placeholder="vous@exemple.com" required autocomplete="email" />
+        <div class="actions">
+          <button class="btn primary" type="submit">Me désinscrire</button>
+          <a class="btn ghost" href="/blog.html">Voir le blog</a>
+        </div>
+      </form>
+      <div class="fine">Vous pouvez aussi répondre « STOP » à la lettre ou écrire à
+        <a href="mailto:contact@elok.fr?subject=D%C3%A9sinscription%20lettre%20ELOK" style="text-decoration:underline; color:var(--green);">contact@elok.fr</a>.</div>
+    </div>
+  </div>
+</body>
+</html>
