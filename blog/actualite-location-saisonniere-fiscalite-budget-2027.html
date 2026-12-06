@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+  <title>Location saisonnière : budget 2027, fiscalité et enregistrement, le point de décembre 2026 · ELOK</title>
+  <meta name="description" content="Budget 2027 et amortissement LMNP plafonné, enregistrement national des meublés de tourisme, micro-BIC, prélèvements sociaux : ce qui change pour la location courte durée." />
+  <link rel="canonical" href="https://elok.fr/blog/actualite-location-saisonniere-fiscalite-budget-2027.html" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../Photos/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../Photos/favicon-16.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{ --green:#1F3D2B; --cream:#F6F4EF; --ink:#111111; --muted:rgba(17,17,17,.72); --shadow-soft:0 18px 55px rgba(0,0,0,.12); --shadow-strong:0 26px 80px rgba(0,0,0,.16); --radius-2:26px; --max:980px; }
+    *{ box-sizing:border-box; margin:0; padding:0; }
+    html,body{ overflow-x:hidden; }
+    body{ background:var(--cream); color:var(--ink); font-family:"DM Sans",system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; line-height:1.55; -webkit-font-smoothing:antialiased; }
+    a{ color:inherit; text-decoration:none; }
+    .wrap{ max-width:var(--max); margin:0 auto; padding:0 18px; }
+    .topbar{ position:sticky; top:0; z-index:60; padding:14px 0; background:rgba(246,244,239,.72); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border-bottom:1px solid rgba(17,17,17,.08); }
+    .nav{ display:flex; align-items:center; justify-content:space-between; gap:12px; }
+    .brand{ display:flex; align-items:center; gap:10px; min-width:0; }
+    .brand-logo{ height:28px; width:28px; border-radius:50%; object-fit:cover; display:block; }
+    .hamburger{ width:44px; height:44px; border-radius:14px; border:1px solid rgba(31,61,43,.18); background:rgba(255,255,255,.60); display:inline-flex; align-items:center; justify-content:center; box-shadow:0 10px 30px rgba(0,0,0,.06); cursor:pointer; }
+    .hamburger svg{ width:20px; height:20px; }
+    .drawer-backdrop{ position:fixed; inset:0; background:rgba(17,17,17,.42); opacity:0; pointer-events:none; transition:opacity .2s; z-index:70; }
+    .drawer{ position:fixed; top:0; right:0; height:100%; width:min(380px,88vw); background:rgba(246,244,239,.98); border-left:1px solid rgba(17,17,17,.10); box-shadow:0 22px 80px rgba(0,0,0,.18); transform:translateX(110%); transition:transform .22s ease; z-index:71; padding:16px; display:flex; flex-direction:column; gap:10px; }
+    .drawer-head{ display:flex; align-items:center; justify-content:space-between; gap:12px; padding-bottom:10px; border-bottom:1px solid rgba(17,17,17,.08); }
+    .drawer-title{ font-family:"Playfair Display",serif; font-weight:700; font-size:18px; }
+    .drawer-close{ width:44px; height:44px; border-radius:14px; border:1px solid rgba(31,61,43,.18); background:rgba(255,255,255,.65); display:inline-flex; align-items:center; justify-content:center; cursor:pointer; }
+    .drawer a{ display:flex; padding:12px; border-radius:14px; font-weight:700; color:rgba(17,17,17,.92); }
+    .drawer a:hover{ background:rgba(31,61,43,.08); color:var(--green); }
+    .drawer a.active{ background:rgba(31,61,43,.10); color:var(--green); }
+    .drawer-actions{ margin-top:auto; display:grid; gap:10px; padding-top:10px; border-top:1px solid rgba(17,17,17,.08); }
+    .btn{ display:inline-flex; align-items:center; justify-content:center; padding:12px 18px; border-radius:999px; border:1px solid rgba(31,61,43,.18); font-weight:700; font-size:14px; white-space:nowrap; background:transparent; }
+    .btn.primary{ background:var(--green); color:#fff; border-color:rgba(31,61,43,.55); }
+    .drawer-open .drawer-backdrop{ opacity:1; pointer-events:auto; }
+    .drawer-open .drawer{ transform:translateX(0); }
+    .hero{ padding:34px 0 10px; }
+    .back{ display:inline-flex; align-items:center; gap:10px; color:var(--green); font-weight:800; margin-bottom:14px; }
+    .back span{ border-bottom:1px solid rgba(31,61,43,.25); padding-bottom:2px; }
+    .kicker{ font-size:12px; letter-spacing:2.6px; text-transform:uppercase; color:rgba(17,17,17,.58); margin-bottom:10px; }
+    h1{ font-family:"Playfair Display",serif; font-weight:700; font-size:clamp(34px,4.2vw,56px); line-height:1.06; margin-bottom:12px; letter-spacing:-0.4px; }
+    .lead{ color:rgba(17,17,17,.72); font-size:18px; max-width:72ch; margin-top:8px; }
+    .cover{ margin:22px 0 26px; border-radius:var(--radius-2); overflow:hidden; box-shadow:var(--shadow-strong); border:1px solid rgba(17,17,17,.08); background:linear-gradient(160deg,rgba(17,17,17,.20) 0%,rgba(17,17,17,.50) 100%),url("../Photos/pexels-photo-9582421.webp") center/cover no-repeat; min-height:240px; }
+    @media(max-width:560px){ .wrap{padding:0 16px;} .cover{min-height:210px;border-radius:22px;} .lead{font-size:17px;} }
+    .article{ padding:8px 0 84px; }
+    .quote{ border-left:4px solid var(--green); padding:12px 14px 12px 16px; margin:18px 0 22px; color:rgba(17,17,17,.74); font-size:18px; background:rgba(255,255,255,.35); border-radius:12px; }
+    h2{ font-family:"Playfair Display",serif; font-weight:700; font-size:clamp(24px,2.4vw,32px); line-height:1.15; margin:28px 0 10px; color:var(--green); }
+    p{ margin:10px 0; color:rgba(17,17,17,.84); }
+    ul{ margin:12px 0 14px 20px; color:rgba(17,17,17,.84); display:grid; gap:8px; }
+    li{ margin-left:6px; }
+    .alert{ background:rgba(200,100,26,.07); border:1px solid rgba(200,100,26,.22); border-radius:14px; padding:14px 16px; margin:18px 0; }
+    .alert strong{ color:rgba(150,60,0,.85); }
+    .alert p{ color:rgba(17,17,17,.80); margin:0; }
+    .good{ background:rgba(31,61,43,.06); border:1px solid rgba(31,61,43,.18); border-radius:14px; padding:14px 16px; margin:18px 0; }
+    .good p{ color:rgba(17,17,17,.80); margin:0; }
+    .card{ margin:28px 0 0; padding:18px 16px; border-radius:var(--radius-2); border:1px solid rgba(17,17,17,.10); background:rgba(255,255,255,.55); box-shadow:var(--shadow-soft); }
+    .card h3{ font-family:"Playfair Display",serif; font-size:20px; margin-bottom:8px; line-height:1.15; }
+    .card p{ margin:0 0 12px; color:rgba(17,17,17,.74); }
+    footer{ padding:42px 0; border-top:1px solid rgba(17,17,17,.08); color:rgba(17,17,17,.72); font-size:13px; }
+
+    .article-date{ font-size:13px; color:rgba(17,17,17,.48); margin-bottom:18px; letter-spacing:.2px; }
+    .share-block{ margin:36px 0 0; padding:22px 0 0; border-top:1px solid rgba(17,17,17,.09); }
+    .share-label{ font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:2px; color:rgba(17,17,17,.50); margin-bottom:12px; }
+    .share-links{ display:flex; flex-wrap:wrap; gap:8px; }
+    .share-btn{ display:inline-flex; align-items:center; gap:7px; padding:9px 15px; border-radius:999px; border:1px solid rgba(17,17,17,.14); font-size:13px; font-weight:600; color:rgba(17,17,17,.80); background:rgba(255,255,255,.65); cursor:pointer; transition:background .15s,color .15s,border-color .15s; text-decoration:none; }
+    .share-btn:hover{ background:rgba(31,61,43,.08); border-color:var(--green); color:var(--green); }
+    .comments-block{ margin:44px 0 0; padding:32px 0 0; border-top:1px solid rgba(17,17,17,.09); }
+    .comments-title{ font-family:"Playfair Display",serif; font-weight:700; font-size:clamp(22px,2.2vw,28px); color:var(--green); margin-bottom:20px; }
+    /* Mobile : bouton menu à gauche, logo à droite, menu qui s'ouvre depuis la gauche */
+    @media (max-width: 860px){
+      .nav{ flex-direction: row-reverse; }
+      .drawer{ left:0; right:auto; transform: translateX(-110%); border-left:0; border-right:1px solid rgba(17,17,17,.10); background:#f6f4ef; }
+      .drawer-open .drawer{ transform: translateX(0); }
+    }
+  </style>
+  <!-- Google tags - GA4 + Google Ads -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-LFL02F4JRN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-LFL02F4JRN');
+    gtag('config', 'AW-17675031161');
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BlogPosting","headline":"Location saisonnière : budget 2027, fiscalité, enregistrement… le point de décembre 2026","description":"Budget 2027 et amortissement LMNP plafonné, enregistrement national des meublés de tourisme, micro-BIC, prélèvements sociaux : ce qui change pour la location courte durée.","datePublished":"2026-12-06","dateModified":"2026-12-06","mainEntityOfPage":"https://elok.fr/blog/actualite-location-saisonniere-fiscalite-budget-2027.html","image":"https://elok.fr/Photos/pexels-photo-9582421.webp","author":{"@type":"Organization","name":"ELOK"},"publisher":{"@type":"Organization","name":"ELOK","logo":{"@type":"ImageObject","url":"https://elok.fr/Photos/logo-circle-1024.png"}}}
+  </script>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <nav class="nav" aria-label="Navigation principale">
+        <a class="brand" href="../index.html" aria-label="Retour accueil">
+          <img class="brand-logo" src="../Photos/logo-header-circle.png" alt="ELOK">
+        </a>
+        <button class="hamburger" id="openDrawer" aria-label="Ouvrir le menu" aria-controls="drawer" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu">
+    <div class="drawer-head">
+      <div style="display:flex; align-items:center; gap:10px;">
+        <img class="brand-logo" src="../Photos/logo-header-circle.png" alt="ELOK">
+        <div class="drawer-title">Menu</div>
+      </div>
+      <button class="drawer-close" id="closeDrawer" aria-label="Fermer le menu">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" width="18" height="18">
+          <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+    <a href="../index.html#concept">Concept</a>
+    <a href="../index.html#services">Prestations</a>
+    <a href="../index.html#methode">Méthode</a>
+    <a href="../index.html#avis">Avis</a>
+    <a class="active" href="../blog.html">Blog</a>
+    <a href="../index.html#contact">Contact</a>
+    <div class="drawer-actions">
+      <a class="btn" href="mailto:contact@elok.fr">contact@elok.fr</a>
+      <a class="btn primary" href="../index.html#contact">Confier mon bien</a>
+    </div>
+  </aside>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <a class="back" href="../blog.html"><span>← Retour au blog</span></a>
+        <div class="kicker">Actualité · Fiscalité · Décembre 2026</div>
+        <div class="article-date">Publié le 6 décembre 2026</div>
+        <h1>Location saisonnière : budget 2027, fiscalité, enregistrement… le point de décembre 2026</h1>
+        <p class="lead">
+          Amortissement plafonné dans le budget 2027, enregistrement national obligatoire, hausses d'impôts déjà en vigueur : ce qui change pour les propriétaires en location courte durée, et comment s'y préparer.
+        </p>
+        <div class="cover" role="img" aria-label="Actualité location saisonnière et fiscalité 2027"></div>
+        <div class="share-block">
+          <p class="share-label">Partager cet article</p>
+          <div class="share-links">
+            <a class="share-btn" id="share-fb" href="#" target="_blank" rel="noopener">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#1877F2" aria-hidden="true"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07z"/></svg>
+              Facebook
+            </a>
+            <a class="share-btn" id="share-wa" href="#" target="_blank" rel="noopener">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#25D366" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15s-.77.97-.94 1.17c-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.09 4.49.71.31 1.27.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.41-.07-.13-.27-.2-.57-.35z"/><path d="M12 0C5.37 0 0 5.37 0 12c0 2.12.56 4.11 1.53 5.84L0 24l6.3-1.51A11.94 11.94 0 0012 24c6.63 0 12-5.37 12-12S18.63 0 12 0zm0 21.9c-1.86 0-3.59-.5-5.09-1.37l-.36-.22-3.74.9.93-3.64-.24-.38A9.87 9.87 0 012.1 12C2.1 6.52 6.52 2.1 12 2.1c5.48 0 9.9 4.42 9.9 9.9 0 5.48-4.42 9.9-9.9 9.9z"/></svg>
+              WhatsApp
+            </a>
+            <a class="share-btn" id="share-li" href="#" target="_blank" rel="noopener">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#0A66C2" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.37V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.35-1.85 3.58 0 4.25 2.36 4.25 5.43v6.31zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zm1.78 13.02H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+              LinkedIn
+            </a>
+            <a class="share-btn" id="share-x" href="#" target="_blank" rel="noopener">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.747l7.73-8.835L1.254 2.25H8.08l4.259 5.631 5.905-5.631zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              X / Twitter
+            </a>
+            <button class="share-btn" id="share-copy" onclick="copyLink()">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/></svg>
+              Copier le lien
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="article">
+      <div class="wrap">
+        <div class="quote">
+          Rien n'est encore définitivement voté pour 2027. Mais le message est clair : la location touristique
+          sera <strong>moins avantagée fiscalement</strong> que la location classique. Ceux qui anticipent garderont l'essentiel de leur rentabilité.
+        </div>
+
+        <p>
+          Fin d'année chargée pour les propriétaires en location courte durée : le budget 2027 est en cours de vote,
+          l'enregistrement national des meublés de tourisme arrive et plusieurs hausses d'impôts de 2025 et 2026 s'appliquent déjà.
+          Voici le point au 6 décembre 2026, avec ce que nous conseillons à nos propriétaires de Gien et du Giennois.
+        </p>
+
+        <h2>1. Budget 2027 : l'amortissement des meublés de tourisme plafonné</h2>
+        <p>
+          C'est la mesure qui fait le plus parler. L'article 7 du projet de loi de finances pour 2027, déposé le 1er octobre,
+          vise les loueurs en meublé non professionnels (LMNP) imposés au <strong>régime réel</strong>. Aujourd'hui, ils peuvent déduire
+          chaque année une part de la valeur du logement (l'amortissement), souvent sans payer d'impôt sur leurs loyers pendant des années.
+        </p>
+        <p>Le texte prévoit de limiter cet avantage :</p>
+        <ul>
+          <li><strong>Location meublée classique</strong> : amortissement limité à 2,5 % de la valeur du bâti par an, et à 7 000 € par an et par foyer fiscal.</li>
+          <li><strong>Meublé de tourisme (classé ou non)</strong> : limite plus stricte, <strong>1,5 % et 5 000 €</strong> par an et par foyer fiscal.</li>
+          <li><strong>Fin du report</strong> : l'amortissement non utilisé une année serait perdu, alors qu'il est aujourd'hui reportable sans limite.</li>
+        </ul>
+        <p>
+          Exemple : pour un logement dont la partie bâtie vaut 255 000 €, la déduction annuelle passerait d'environ 10 200 € à 6 375 € en location
+          classique, et à 3 825 € en location touristique. Moins d'amortissement, c'est plus de loyers imposables.
+        </p>
+
+        <h2>2. Où en est le vote ?</h2>
+        <ul>
+          <li><strong>30 octobre</strong> : les députés suppriment la mesure.</li>
+          <li><strong>4 novembre</strong> : l'Assemblée rejette l'ensemble de la partie « recettes » du budget. Les amendements votés tombent, le Sénat repart du texte du gouvernement.</li>
+          <li><strong>24 novembre</strong> : le Sénat adopte l'article 7, mais en <strong>épargne les locations commencées au plus tard le 1er octobre 2026</strong>, tant que le propriétaire ne change pas. Pour elles, ni plafond, ni fin du report.</li>
+          <li><strong>9 décembre</strong> : vote du budget au Sénat, puis commission mixte paritaire (députés et sénateurs) à la mi-décembre.</li>
+        </ul>
+        <div class="alert">
+          <p><strong>⚠️ À retenir :</strong> rien n'est définitif. La clause qui protège les locations existantes peut être maintenue, modifiée ou supprimée
+          dans la version finale. Si le Parlement ne s'accorde pas dans les délais, le gouvernement peut appliquer le budget par ordonnance, sur la base de son propre texte.
+          Nous mettrons cet article à jour dès l'adoption.</p>
+        </div>
+        <div class="good">
+          <p><strong>✅ En pratique :</strong> si votre logement est déjà en location meublée depuis avant le 1er octobre 2026, la version du Sénat ne change rien pour vous.
+          Si vous achetez ou démarrez une location en 2027, faites vos calculs de rentabilité avec le plafond, pas sans.</p>
+        </div>
+
+        <h2>3. Ce qui s'applique déjà (et qu'on oublie souvent)</h2>
+        <p>Le budget 2027 arrive après trois tours de vis déjà en vigueur :</p>
+        <ul>
+          <li>
+            <strong>Micro-BIC réduit depuis les revenus 2025</strong> (loi Le Meur) : abattement de <strong>30 % jusqu'à 15 000 €</strong> de recettes pour un meublé de tourisme non classé,
+            <strong>50 % jusqu'à 77 700 €</strong> pour un meublé classé. Le micro-BIC n'est pas visé par le budget 2027.
+          </li>
+          <li>
+            <strong>Prélèvements sociaux à 18,6 %</strong> depuis le 1er janvier 2026 (contre 17,2 % avant) sur les revenus de location meublée.
+          </li>
+          <li>
+            <strong>Plus-value à la revente</strong> : depuis le 15 février 2025, les amortissements déduits au régime réel sont réintégrés dans le calcul de la plus-value.
+            Concrètement, plus vous avez amorti, plus la plus-value imposable est élevée. L'amortissement du mobilier n'est pas concerné.
+          </li>
+        </ul>
+        <p>
+          Pour le détail du choix entre micro-BIC et régime réel, voir notre guide
+          <a href="https://elok.fr/blog/fiscalite-location-courte-duree-lmnp-micro-bic-2026.html" style="text-decoration:underline;">fiscalité de la location courte durée : LMNP, micro-BIC</a>.
+        </p>
+
+        <h2>4. Enregistrement national : tous les meublés de tourisme concernés</h2>
+        <p>
+          Jusqu'ici, le numéro d'enregistrement n'était obligatoire que dans certaines communes, surtout en zones tendues.
+          Avec la loi Le Meur, cela change : à l'ouverture du <strong>téléservice national</strong>, annoncée pour le quatrième trimestre 2026,
+          chaque meublé de tourisme devra être enregistré, <strong>dans toutes les communes</strong>, y compris à Gien et dans les villages alentour.
+        </p>
+        <ul>
+          <li>La démarche vise tous les loueurs : résidence principale ou secondaire, classé ou non, via une plateforme ou en direct.</li>
+          <li>Un loueur qui a déjà un numéro communal devra aussi passer par le téléservice national.</li>
+          <li>Le numéro devra apparaître sur chaque annonce (Airbnb, Booking, Abritel…). Une annonce sans numéro peut être retirée, et l'absence de déclaration est passible d'une amende pouvant atteindre 10 000 €.</li>
+        </ul>
+        <div class="good">
+          <p><strong>✅ À préparer dès maintenant :</strong> adresse exacte et références du logement, statut (résidence principale ou non), classement éventuel,
+          numéro SIRET. Le jour de l'ouverture, l'enregistrement prendra quelques minutes.</p>
+        </div>
+
+        <h2>5. Performance énergétique : le DPE compte aussi en courte durée</h2>
+        <p>
+          La loi Le Meur a étendu au meublé de tourisme une logique déjà connue en location classique : un logement trop énergivore ne peut plus
+          être déclaré en location touristique là où une déclaration est exigée. Le seuil se relèvera progressivement (classe E à partir de 2028, puis D en 2034).
+          Si votre logement est classé F ou G, c'est le moment d'en tenir compte dans votre plan de travaux.
+        </p>
+
+        <h2>6. Nos conseils pour 2027</h2>
+        <ul>
+          <li><strong>Faire classer son meublé</strong> : c'est souvent le levier le plus simple. Au micro-BIC, l'abattement passe de 30 % à 50 % et le plafond de 15 000 € à 77 700 €.</li>
+          <li><strong>Refaire ses calculs avant tout achat</strong> : un investissement prévu au régime réel doit être simulé avec le plafond de 1,5 % et 5 000 €, et comparé au micro-BIC classé.</li>
+          <li><strong>Ne pas arrêter d'amortir par peur de la plus-value</strong> : la réintégration ne joue qu'à la revente, et les abattements pour durée de détention l'atténuent fortement sur une détention longue.</li>
+          <li><strong>Regarder la moyenne durée</strong> : séjours professionnels et missions de plusieurs semaines restent une piste solide à Gien. Voir notre article sur la <a href="https://elok.fr/blog/moyenne-duree-airbnb-gien-reservations-sejours-longs.html" style="text-decoration:underline;">moyenne durée à Gien</a>.</li>
+          <li><strong>Se faire accompagner</strong> : chaque situation est différente. Faites valider vos choix par un expert-comptable spécialisé LMNP.</li>
+        </ul>
+
+        <h2>Conclusion : moins d'avantages, pas la fin de la courte durée</h2>
+        <p>
+          Le budget 2027 réduit un avantage fiscal, il n'interdit rien. Un logement bien placé, bien noté et bien géré reste plus rentable
+          en courte durée qu'en location classique sur la plupart des marchés touristiques. La différence se fera sur la gestion :
+          taux d'occupation, prix ajustés à la saison, avis 5 étoiles et conformité sans faille.
+          Pour le contexte réglementaire complet, relisez aussi notre article sur la <a href="https://elok.fr/blog/loi-le-meur-reglementation-airbnb-2026.html" style="text-decoration:underline;">loi Le Meur</a>.
+        </p>
+        <p style="font-size:14px; color:rgba(17,17,17,.6);">
+          Article d'information à jour au 6 décembre 2026, ne constituant pas un conseil fiscal personnalisé. Les mesures du budget 2027 restent soumises au vote final du Parlement.
+        </p>
+
+        <div class="card">
+          <h3>Vous voulez savoir ce que ça change pour votre logement&nbsp;?</h3>
+          <p>
+            ELOK gère votre bien de A à Z à Gien et alentours : enregistrement, classement meublé de tourisme, annonces, prix, ménage et linge.
+            Parlons-en, on vous répond sous 24 h.
+          </p>
+          <a class="btn primary" href="../index.html#contact">Confier mon bien →</a>
+        </div>
+      </div>
+    </section>
+
+
+        <div class="comments-block">
+          <h2 class="comments-title">Questions &amp; commentaires</h2>
+          <div id="disqus_thread"></div>
+          <noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
+        </div>
+
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap">
+        © <script>document.write(new Date().getFullYear())</script> ELOK · Article
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    (function(){
+      const body = document.body;
+      const openBtn = document.getElementById('openDrawer');
+      const closeBtn = document.getElementById('closeDrawer');
+      const backdrop = document.getElementById('drawerBackdrop');
+      const drawer = document.getElementById('drawer');
+      function openDrawer(){ body.classList.add('drawer-open'); openBtn?.setAttribute('aria-expanded','true'); backdrop.setAttribute('aria-hidden','false'); body.style.position='fixed'; body.style.width='100%'; }
+      function closeDrawer(){ body.classList.remove('drawer-open'); openBtn?.setAttribute('aria-expanded','false'); backdrop.setAttribute('aria-hidden','true'); body.style.position=''; body.style.width=''; }
+      openBtn?.addEventListener('click', openDrawer);
+      closeBtn?.addEventListener('click', closeDrawer);
+      backdrop?.addEventListener('click', closeDrawer);
+      document.addEventListener('keydown', e => { if(e.key==='Escape' && body.classList.contains('drawer-open')) closeDrawer(); });
+      drawer?.addEventListener('click', e => { const a = e.target.closest('a'); if(a) closeDrawer(); });
+    })();
+  </script>
+
+  <script>
+    (function(){
+      var url = window.location.href;
+      var enc = encodeURIComponent(url);
+      var title = encodeURIComponent(document.title);
+      document.getElementById('share-fb').href = 'https://www.facebook.com/sharer/sharer.php?u=' + enc;
+      document.getElementById('share-wa').href = 'https://wa.me/?text=' + title + '%20' + enc;
+      document.getElementById('share-li').href = 'https://www.linkedin.com/sharing/share-offsite/?url=' + enc;
+      document.getElementById('share-x').href  = 'https://twitter.com/intent/tweet?url=' + enc + '&text=' + title;
+    })();
+    function copyLink(){
+      navigator.clipboard.writeText(window.location.href).then(function(){
+        var btn = document.getElementById('share-copy');
+        var orig = btn.innerHTML;
+        btn.textContent = '✓ Lien copié !';
+        setTimeout(function(){ btn.innerHTML = orig; }, 2000);
+      });
+    }
+  </script>
+  <script>
+    var disqus_config = function(){
+      this.page.url = window.location.href;
+      this.page.identifier = window.location.pathname;
+    };
+    (function(){
+      var d = document, s = d.createElement('script');
+      s.src = 'https://elok-blog.disqus.com/embed.js';
+      s.setAttribute('data-timestamp', +new Date());
+      (d.head || d.body).appendChild(s);
+    })();
+  </script>
+  <script id="dsq-count-scr" src="//elok-blog.disqus.com/count.js" async></script>
+</body>
+</html>
